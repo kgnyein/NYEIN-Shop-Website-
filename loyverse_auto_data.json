@@ -2,6 +2,276 @@
   "items": {
     "items": [
       {
+        "id": "3d258b33-4697-417e-aaa0-7b45233bda42",
+        "handle": "ch936-ခဲကောက်လက်ကိုင်",
+        "reference_id": null,
+        "item_name": "CH936 ခဲကောက်လက်ကိုင်",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": null,
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-01T10:21:12.000Z",
+        "updated_at": "2026-12-01T10:21:12.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "6bd4a107-8ba2-4098-908b-ad67422f3a19",
+            "item_id": "3d258b33-4697-417e-aaa0-7b45233bda42",
+            "sku": "11107",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": null,
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 150.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 150.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-01T10:21:12.000Z",
+            "updated_at": "2026-12-01T10:21:12.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "5f11dd24-71ce-4425-a777-262365ab2e7d",
+        "handle": "fabric-မီးခံတိပ်-20mm",
+        "reference_id": null,
+        "item_name": "Fabric မီးခံတိပ် 20mm",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": null,
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-01T10:20:22.000Z",
+        "updated_at": "2026-12-01T10:20:22.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "4d31a1cb-ba4d-46da-8fac-d47a588bf7df",
+            "item_id": "5f11dd24-71ce-4425-a777-262365ab2e7d",
+            "sku": "11106",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": null,
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 100.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 100.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-01T10:20:22.000Z",
+            "updated_at": "2026-12-01T10:20:22.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "239468c3-c59a-4251-847b-4209dcf9caeb",
+        "handle": "civi-1-/1s-oled",
+        "reference_id": null,
+        "item_name": "Civi 1 /1s oled",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": null,
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-01T08:02:53.000Z",
+        "updated_at": "2026-12-01T08:02:53.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "b916c293-db79-44a6-a03a-ffc5c6a4d485",
+            "item_id": "239468c3-c59a-4251-847b-4209dcf9caeb",
+            "sku": "11105",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": null,
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 1500.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 1500.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-01T08:02:53.000Z",
+            "updated_at": "2026-12-01T08:02:53.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "a560346a-d9d1-4014-b4ac-7027661cfe96",
+        "handle": "relife-1.5-screwdriver",
+        "reference_id": null,
+        "item_name": "RELIFE 1.5 Screwdriver",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "6cff14ba-139d-45e0-b047-563ecb2fb0ab",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": "https://api.loyverse.com/image/a560346a-d9d1-4014-b4ac-7027661cfe96",
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-01T07:35:40.000Z",
+        "updated_at": "2026-12-01T07:35:40.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "3cebfa3f-df8f-449b-ae7c-a8bebaa489e7",
+            "item_id": "a560346a-d9d1-4014-b4ac-7027661cfe96",
+            "sku": "11104",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "6941590205649",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 170.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 170.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-01T07:35:40.000Z",
+            "updated_at": "2026-12-01T07:35:40.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "a2c55d17-2c7d-4bfc-a1c2-e462e3e83c5c",
+        "handle": "relife-0.6-screwdriver",
+        "reference_id": null,
+        "item_name": "RELIFE 0.6 Screwdriver",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "6cff14ba-139d-45e0-b047-563ecb2fb0ab",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": "https://api.loyverse.com/image/a2c55d17-2c7d-4bfc-a1c2-e462e3e83c5c",
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-01T07:33:31.000Z",
+        "updated_at": "2026-12-01T07:33:31.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "4d3a3bd0-5ef0-4603-8b19-bd13115b9a42",
+            "item_id": "a2c55d17-2c7d-4bfc-a1c2-e462e3e83c5c",
+            "sku": "10044",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "6941590205670",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 170.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 170.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-01T07:33:31.000Z",
+            "updated_at": "2026-12-01T07:33:31.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
         "id": "99ece737-6a5e-4c4a-9b24-037317512cb1",
         "handle": "vivo-y03/y03t/y18-4g-usb-board",
         "reference_id": null,
@@ -1195,7 +1465,7 @@
         "reference_id": null,
         "item_name": "oppo A1k /Realme C2",
         "description": null,
-        "track_stock": true,
+        "track_stock": false,
         "sold_by_weight": false,
         "is_composite": false,
         "use_production": false,
@@ -1211,7 +1481,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-11-20T11:09:04.000Z",
-        "updated_at": "2026-11-20T11:09:04.000Z",
+        "updated_at": "2026-12-01T08:00:04.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -1234,7 +1504,7 @@
                 "price": 380.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
-                "low_stock": 0
+                "low_stock": null
               }
             ],
             "created_at": "2026-11-20T11:09:04.000Z",
@@ -1265,7 +1535,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-11-20T10:59:27.000Z",
-        "updated_at": "2026-11-20T10:59:27.000Z",
+        "updated_at": "2026-12-01T07:59:11.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -1285,7 +1555,7 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 420.0,
+                "price": 380.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 0
@@ -8609,7 +8879,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-10-13T10:51:39.000Z",
-        "updated_at": "2026-10-13T10:51:39.000Z",
+        "updated_at": "2026-12-01T10:18:55.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -8620,7 +8890,7 @@
             "option1_value": null,
             "option2_value": null,
             "option3_value": null,
-            "barcode": null,
+            "barcode": "RT01659",
             "cost": 0.0,
             "purchase_cost": null,
             "default_pricing_type": "FIXED",
@@ -8629,14 +8899,14 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 210.0,
+                "price": 200.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 0
               }
             ],
             "created_at": "2026-10-13T10:51:39.000Z",
-            "updated_at": "2026-10-13T10:51:39.000Z",
+            "updated_at": "2026-12-01T10:18:55.000Z",
             "deleted_at": null
           }
         ]
@@ -20057,7 +20327,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-09-03T04:40:49.000Z",
-        "updated_at": "2026-09-03T04:40:49.000Z",
+        "updated_at": "2026-12-01T07:41:00.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -20068,7 +20338,7 @@
             "option1_value": null,
             "option2_value": null,
             "option3_value": null,
-            "barcode": null,
+            "barcode": "6941590215259",
             "cost": 0.0,
             "purchase_cost": null,
             "default_pricing_type": "FIXED",
@@ -20077,14 +20347,14 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 80.0,
+                "price": 75.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
-                "low_stock": 1
+                "low_stock": 0
               }
             ],
             "created_at": "2026-09-03T04:40:49.000Z",
-            "updated_at": "2026-09-03T04:40:49.000Z",
+            "updated_at": "2026-12-01T07:41:00.000Z",
             "deleted_at": null
           }
         ]
@@ -21713,7 +21983,7 @@
         "id": "63a6ac3e-9839-49da-95f3-5f1b8d66a31b",
         "handle": "bga-flux-paste-blue",
         "reference_id": null,
-        "item_name": "BGA Flux Paste Blue",
+        "item_name": "Flux Paste Blue F-22A",
         "description": null,
         "track_stock": true,
         "sold_by_weight": false,
@@ -21731,7 +22001,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-09-02T07:58:23.000Z",
-        "updated_at": "2026-09-02T07:58:23.000Z",
+        "updated_at": "2026-12-01T07:38:02.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -21742,7 +22012,7 @@
             "option1_value": null,
             "option2_value": null,
             "option3_value": null,
-            "barcode": "6971806510601",
+            "barcode": "6941590210896",
             "cost": 0.0,
             "purchase_cost": null,
             "default_pricing_type": "FIXED",
@@ -21751,14 +22021,14 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 65.0,
+                "price": 80.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
-                "low_stock": 1
+                "low_stock": 0
               }
             ],
             "created_at": "2026-09-02T07:58:24.000Z",
-            "updated_at": "2026-09-02T07:58:24.000Z",
+            "updated_at": "2026-12-01T07:38:02.000Z",
             "deleted_at": null
           }
         ]
@@ -21821,7 +22091,7 @@
         "id": "6fd3092e-14dc-482b-a477-7b6e9db75211",
         "handle": "halogen--free-flux-paste",
         "reference_id": null,
-        "item_name": "Halogen -free Flux Paste",
+        "item_name": "BGA  Flux Paste RL-420-UV",
         "description": null,
         "track_stock": true,
         "sold_by_weight": false,
@@ -21839,7 +22109,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-09-02T07:56:11.000Z",
-        "updated_at": "2026-09-02T07:56:11.000Z",
+        "updated_at": "2026-12-01T07:39:49.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -21850,7 +22120,7 @@
             "option1_value": null,
             "option2_value": null,
             "option3_value": null,
-            "barcode": "6971806510625",
+            "barcode": "6971806510601",
             "cost": 0.0,
             "purchase_cost": null,
             "default_pricing_type": "FIXED",
@@ -21859,14 +22129,14 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 65.0,
+                "price": 80.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
-                "low_stock": 1
+                "low_stock": 0
               }
             ],
             "created_at": "2026-09-02T07:56:11.000Z",
-            "updated_at": "2026-09-02T07:56:11.000Z",
+            "updated_at": "2026-12-01T07:39:49.000Z",
             "deleted_at": null
           }
         ]
@@ -31217,7 +31487,7 @@
         "id": "bb9d2e66-8b1f-46bf-8906-df2d53dda237",
         "handle": "redmi-note-13-4g/-redmi-note-14-oled",
         "reference_id": null,
-        "item_name": "Redmi note 13 4G/Note 14 4G/5G OLED KASBEAR",
+        "item_name": "Redmi note 13 4G/Note 14 4G/5G OLED",
         "description": null,
         "track_stock": true,
         "sold_by_weight": false,
@@ -31235,7 +31505,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-05-21T10:38:35.000Z",
-        "updated_at": "2026-11-28T02:31:00.000Z",
+        "updated_at": "2026-12-01T10:10:01.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -31246,7 +31516,7 @@
             "option1_value": null,
             "option2_value": null,
             "option3_value": null,
-            "barcode": "063330",
+            "barcode": "TL02163",
             "cost": 0.0,
             "purchase_cost": null,
             "default_pricing_type": "FIXED",
@@ -31262,7 +31532,7 @@
               }
             ],
             "created_at": "2026-05-21T10:38:35.000Z",
-            "updated_at": "2026-10-07T14:46:50.000Z",
+            "updated_at": "2026-12-01T10:10:01.000Z",
             "deleted_at": null
           }
         ]
@@ -40417,7 +40687,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-12-04T11:42:47.000Z",
-        "updated_at": "2026-11-22T06:03:30.000Z",
+        "updated_at": "2026-12-01T10:10:28.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -41713,7 +41983,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-10-04T12:43:50.000Z",
-        "updated_at": "2026-11-24T11:02:25.000Z",
+        "updated_at": "2026-12-01T07:57:26.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -41733,7 +42003,7 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 450.0,
+                "price": 430.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 0
@@ -46773,7 +47043,7 @@
         "reference_id": null,
         "item_name": "Screw *0.8 RELIFE RL-728",
         "description": null,
-        "track_stock": false,
+        "track_stock": true,
         "sold_by_weight": false,
         "is_composite": false,
         "use_production": false,
@@ -46789,7 +47059,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-06-18T11:44:00.000Z",
-        "updated_at": "2026-11-14T08:26:12.000Z",
+        "updated_at": "2026-12-01T07:31:47.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -46802,14 +47072,14 @@
             "option3_value": null,
             "barcode": "6941590205632",
             "cost": 0.0,
-            "purchase_cost": null,
+            "purchase_cost": 0.0,
             "default_pricing_type": "FIXED",
             "default_price": 150.0,
             "stores": [
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 150.0,
+                "price": 170.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": null
@@ -49327,7 +49597,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-04-19T11:14:41.000Z",
-        "updated_at": "2026-10-08T08:28:01.000Z",
+        "updated_at": "2026-12-01T03:45:54.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -49651,7 +49921,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-04-01T01:51:07.000Z",
-        "updated_at": "2026-11-02T03:59:05.000Z",
+        "updated_at": "2026-12-01T10:23:09.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -49671,7 +49941,7 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 320.0,
+                "price": 350.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 0
@@ -53431,7 +53701,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-02-14T12:01:11.000Z",
-        "updated_at": "2026-11-16T10:30:00.000Z",
+        "updated_at": "2026-12-01T10:22:24.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -53451,7 +53721,7 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 240.0,
+                "price": 260.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 1
@@ -54403,7 +54673,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-01-06T12:07:17.000Z",
-        "updated_at": "2026-10-12T11:30:15.000Z",
+        "updated_at": "2026-12-01T10:25:01.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -55483,7 +55753,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2024-11-20T02:35:36.000Z",
-        "updated_at": "2026-11-16T10:32:12.000Z",
+        "updated_at": "2026-12-01T10:23:43.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -56167,9 +56437,9 @@
         "id": "6c59896b-f2d3-4b60-8d43-d1a7a72341aa",
         "handle": "redmi-k30-pro-org+/bm4q",
         "reference_id": null,
-        "item_name": "Redmi K30 pro org+/BM4Q",
+        "item_name": "Redmi K30 pro /Poco F2 pro BM4Q",
         "description": null,
-        "track_stock": false,
+        "track_stock": true,
         "sold_by_weight": false,
         "is_composite": false,
         "use_production": false,
@@ -56185,7 +56455,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2024-11-20T01:50:20.000Z",
-        "updated_at": "2026-11-14T08:16:13.000Z",
+        "updated_at": "2026-12-01T10:17:51.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -56198,17 +56468,17 @@
             "option3_value": null,
             "barcode": "BT00840",
             "cost": 0.0,
-            "purchase_cost": null,
+            "purchase_cost": 0.0,
             "default_pricing_type": "FIXED",
             "default_price": 250.0,
             "stores": [
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 250.0,
+                "price": 260.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
-                "low_stock": null
+                "low_stock": 0
               }
             ],
             "created_at": "2024-11-20T01:50:20.000Z",
@@ -56779,7 +57049,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2024-11-19T11:38:50.000Z",
-        "updated_at": "2026-10-11T02:55:15.000Z",
+        "updated_at": "2026-12-01T07:58:51.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -56802,7 +57072,7 @@
                 "price": 380.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
-                "low_stock": 1
+                "low_stock": 0
               }
             ],
             "created_at": "2024-11-19T11:38:50.000Z",
@@ -59678,6 +59948,36 @@
   "inventory": {
     "inventory_levels": [
       {
+        "variant_id": "6bd4a107-8ba2-4098-908b-ad67422f3a19",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 2,
+        "updated_at": "2026-12-01T10:21:11.000Z"
+      },
+      {
+        "variant_id": "4d31a1cb-ba4d-46da-8fac-d47a588bf7df",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-01T10:20:22.000Z"
+      },
+      {
+        "variant_id": "b916c293-db79-44a6-a03a-ffc5c6a4d485",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-01T08:02:53.000Z"
+      },
+      {
+        "variant_id": "3cebfa3f-df8f-449b-ae7c-a8bebaa489e7",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 3,
+        "updated_at": "2026-12-01T07:35:39.000Z"
+      },
+      {
+        "variant_id": "4d3a3bd0-5ef0-4603-8b19-bd13115b9a42",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 2,
+        "updated_at": "2026-12-01T07:33:31.000Z"
+      },
+      {
         "variant_id": "1cd3954e-4dfc-4382-8d0b-ab862e22bcfa",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 2,
@@ -59808,12 +60108,6 @@
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 0,
         "updated_at": "2026-11-23T03:53:52.000Z"
-      },
-      {
-        "variant_id": "c9f1e297-6760-416d-b3d3-25fc96a2d7bc",
-        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-11-23T04:08:44.000Z"
       },
       {
         "variant_id": "c7473247-fa2e-424e-8855-e17b3d49d3b7",
@@ -60592,8 +60886,8 @@
       {
         "variant_id": "0621eb72-1c17-408d-b240-52728512eb34",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-10-29T12:42:49.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-01T10:18:55.000Z"
       },
       {
         "variant_id": "72b0b537-9e8d-46a5-8df1-f866b8f71f7c",
@@ -61942,8 +62236,8 @@
       {
         "variant_id": "186d0f4b-2661-4a5d-a93a-2632fffb34e7",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-11-26T08:43:49.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-01T07:38:02.000Z"
       },
       {
         "variant_id": "15fdf8ff-38aa-4991-9268-c9c9c1adbb29",
@@ -61954,8 +62248,8 @@
       {
         "variant_id": "61ecc6e4-86fc-4067-bb25-5466f0fe96db",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-10-19T10:46:49.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-01T07:39:49.000Z"
       },
       {
         "variant_id": "87ede42e-b3c0-4974-b475-0d22117bed1f",
@@ -62872,8 +63166,8 @@
       {
         "variant_id": "a3461af7-f48a-48dd-918f-a60a1e01087a",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-11-28T02:31:00.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-01T10:10:01.000Z"
       },
       {
         "variant_id": "d232e3fe-1785-45c3-a28e-b1891e6e98bd",
@@ -63058,8 +63352,8 @@
       {
         "variant_id": "8ccfeb0d-202a-4b90-a7fb-e808da071768",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-11-27T07:28:31.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-01T04:37:08.000Z"
       },
       {
         "variant_id": "5b9afaac-e2e0-4878-bf7a-173991fee1fc",
@@ -63376,8 +63670,8 @@
       {
         "variant_id": "a39cb047-e67b-4343-baa9-00f2901f0474",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-11-22T06:43:40.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-01T05:06:59.000Z"
       },
       {
         "variant_id": "fc9768c8-9fab-40e6-8c22-9121b3ada121",
@@ -63484,8 +63778,8 @@
       {
         "variant_id": "e66025e0-c702-4bed-9d75-194dd167b52e",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 3,
-        "updated_at": "2026-11-12T04:24:33.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-01T10:42:26.000Z"
       },
       {
         "variant_id": "d440dab6-baf5-470e-a1df-2f8ee68bb321",
@@ -63665,7 +63959,7 @@
         "variant_id": "222e9d86-ea24-49ed-baac-8f807633c342",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 3,
-        "updated_at": "2026-11-17T10:57:41.000Z"
+        "updated_at": "2026-12-01T07:42:19.000Z"
       },
       {
         "variant_id": "ecabd7a7-e3ba-4aac-9f40-1cc18b36c8da",
@@ -63850,8 +64144,8 @@
       {
         "variant_id": "37deb6d1-0be8-4ffb-b883-12577cacd3b2",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-11-27T09:46:43.000Z"
+        "in_stock": 3,
+        "updated_at": "2026-12-01T10:10:28.000Z"
       },
       {
         "variant_id": "cdb5e73c-5c7d-49f6-b2c0-141831ad9d93",
@@ -64520,6 +64814,12 @@
         "updated_at": "2025-12-27T12:23:11.000Z"
       },
       {
+        "variant_id": "bd389e82-3dae-4b70-af8f-963d581fdff7",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-01T07:31:47.000Z"
+      },
+      {
         "variant_id": "576e996b-1c79-412b-a34f-2deb9de38eb7",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 2,
@@ -64648,8 +64948,8 @@
       {
         "variant_id": "0112f6e5-4160-4ea6-bcbe-0e32e0b434e2",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-11-24T11:03:26.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-01T10:42:26.000Z"
       },
       {
         "variant_id": "d9abab77-924a-4b83-bda4-1c53b9448971",
@@ -64768,8 +65068,8 @@
       {
         "variant_id": "e28d1454-e3da-48b3-9f0f-12ca9814a9fa",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-08-11T05:46:07.000Z"
+        "in_stock": 3,
+        "updated_at": "2026-12-01T03:45:54.000Z"
       },
       {
         "variant_id": "5dff3392-2249-4544-aef8-b47d712c5dd4",
@@ -64798,14 +65098,14 @@
       {
         "variant_id": "cd848d45-8bbf-4f10-9183-7ad6a4db037b",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 5,
-        "updated_at": "2026-11-30T03:50:24.000Z"
+        "in_stock": 4,
+        "updated_at": "2026-12-01T02:41:48.000Z"
       },
       {
         "variant_id": "ba5fe885-4b13-464b-a932-3fe10598810c",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-11-25T03:33:26.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-01T10:23:09.000Z"
       },
       {
         "variant_id": "8ae9e9b7-f319-4d21-8e28-50e8a237393c",
@@ -65194,8 +65494,8 @@
       {
         "variant_id": "2c718329-2904-491e-bc83-fa343ad9b693",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-11-26T04:25:39.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-01T10:22:24.000Z"
       },
       {
         "variant_id": "77575f65-727d-43a3-a419-5b6b386fc431",
@@ -65284,14 +65584,14 @@
       {
         "variant_id": "0750295e-10f5-4d8b-a813-282f64f654d1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 6,
-        "updated_at": "2026-11-27T08:55:21.000Z"
+        "in_stock": 5,
+        "updated_at": "2026-12-01T07:25:18.000Z"
       },
       {
         "variant_id": "d76609fb-7b0c-42cf-aae7-c2a88dae400d",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-11-25T05:21:16.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-01T10:25:01.000Z"
       },
       {
         "variant_id": "096ec76c-888e-45a2-8bc1-f6f69983643e",
@@ -65392,8 +65692,8 @@
       {
         "variant_id": "aae0ed13-e9f1-4a22-a69b-2134caa0e8f9",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-11-20T09:24:35.000Z"
+        "in_stock": 3,
+        "updated_at": "2026-12-01T10:23:43.000Z"
       },
       {
         "variant_id": "a7744fe6-438a-48e0-a935-6b52dc17c26a",
@@ -65462,6 +65762,12 @@
         "updated_at": "2026-01-29T11:46:31.000Z"
       },
       {
+        "variant_id": "cdbb3a24-0fc2-4614-9891-982575016488",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-01T10:17:02.000Z"
+      },
+      {
         "variant_id": "834441a3-7cb6-4d08-827b-031135e8a364",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 2,
@@ -65525,7 +65831,7 @@
         "variant_id": "d6b7db4f-9fa1-45c2-8170-a8789d2802ed",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 2,
-        "updated_at": "2026-11-28T02:38:10.000Z"
+        "updated_at": "2026-12-01T07:58:51.000Z"
       },
       {
         "variant_id": "1de10c23-d5dc-4440-beae-de882c7bc7a1",
@@ -65841,5 +66147,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-01 05:16:01"
+  "last_updated": "2026-12-01 17:49:42"
 }
