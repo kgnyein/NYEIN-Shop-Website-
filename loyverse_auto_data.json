@@ -2,6 +2,168 @@
   "items": {
     "items": [
       {
+        "id": "b6d46ad3-a84f-4f41-a934-64e816aee9d8",
+        "handle": "redmi-15c-usb-board",
+        "reference_id": null,
+        "item_name": "Redmi 15C usb board",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "11133a82-0b6e-4c02-8049-65405e5c40b9",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "PURPLE",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-09T04:28:27.000Z",
+        "updated_at": "2026-12-09T04:28:27.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "401c886d-f3c5-4803-9aa6-81d4b248c801",
+            "item_id": "b6d46ad3-a84f-4f41-a934-64e816aee9d8",
+            "sku": "11118",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": null,
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 100.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 100.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-09T04:28:27.000Z",
+            "updated_at": "2026-12-09T04:28:27.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "c286e1cd-a9ea-4133-b48f-0cc363046409",
+        "handle": "redmi-note-13-pro-5g-bm5v",
+        "reference_id": null,
+        "item_name": "Redmi Note 13 pro 5g BM5V",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "ffaf30cf-88cc-4f86-a430-b284da9ed43a",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-09T04:20:47.000Z",
+        "updated_at": "2026-12-09T04:21:06.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "5584665e-1ba2-432a-a6da-db5a4d085e95",
+            "item_id": "c286e1cd-a9ea-4133-b48f-0cc363046409",
+            "sku": "11117",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "027124",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 360.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 360.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-09T04:20:47.000Z",
+            "updated_at": "2026-12-09T04:21:06.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "9863395b-59b6-48e7-820b-389385e61cd8",
+        "handle": "redmi-note-13-pro-5g-body-green",
+        "reference_id": null,
+        "item_name": "Redmi Note 13 pro 5g body green",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": null,
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-09T04:19:40.000Z",
+        "updated_at": "2026-12-09T04:19:40.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "e443e9fd-a67c-482e-871f-64fb7531cc99",
+            "item_id": "9863395b-59b6-48e7-820b-389385e61cd8",
+            "sku": "11116",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "0312155",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 300.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 300.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": null
+              }
+            ],
+            "created_at": "2026-12-09T04:19:40.000Z",
+            "updated_at": "2026-12-09T04:19:40.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
         "id": "e1bf81d4-bdaf-429f-ac59-f152f8bb93e3",
         "handle": "itel-a100c-trojan",
         "reference_id": null,
@@ -4271,7 +4433,7 @@
         "id": "9367f2aa-afc7-4fb4-94be-37dbfbecae9a",
         "handle": "redmi-note-13-pro-5g-oled-trojan",
         "reference_id": null,
-        "item_name": "Redmi Note 13 pro 5G oled Trojan",
+        "item_name": "Redmi Note 13 pro 5G oled",
         "description": null,
         "track_stock": true,
         "sold_by_weight": false,
@@ -4289,7 +4451,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-11-06T11:58:45.000Z",
-        "updated_at": "2026-11-06T11:58:45.000Z",
+        "updated_at": "2026-12-09T04:17:37.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -4300,7 +4462,7 @@
             "option1_value": null,
             "option2_value": null,
             "option3_value": null,
-            "barcode": "TL02305",
+            "barcode": "063211",
             "cost": 0.0,
             "purchase_cost": null,
             "default_pricing_type": "FIXED",
@@ -4316,7 +4478,7 @@
               }
             ],
             "created_at": "2026-11-06T11:58:45.000Z",
-            "updated_at": "2026-11-06T11:58:45.000Z",
+            "updated_at": "2026-12-09T04:17:37.000Z",
             "deleted_at": null
           }
         ]
@@ -30155,7 +30317,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-06-30T04:25:23.000Z",
-        "updated_at": "2026-07-22T05:23:15.000Z",
+        "updated_at": "2026-12-09T04:24:17.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -30533,7 +30695,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-06-21T06:04:37.000Z",
-        "updated_at": "2026-10-28T03:14:09.000Z",
+        "updated_at": "2026-12-09T04:18:31.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -30553,7 +30715,7 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 450.0,
+                "price": 480.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 0
@@ -38689,7 +38851,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-01-17T05:49:51.000Z",
-        "updated_at": "2026-10-01T12:02:15.000Z",
+        "updated_at": "2026-12-09T04:23:40.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -60380,6 +60542,24 @@
   "inventory": {
     "inventory_levels": [
       {
+        "variant_id": "401c886d-f3c5-4803-9aa6-81d4b248c801",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 3,
+        "updated_at": "2026-12-09T04:28:27.000Z"
+      },
+      {
+        "variant_id": "5584665e-1ba2-432a-a6da-db5a4d085e95",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-09T04:21:06.000Z"
+      },
+      {
+        "variant_id": "e443e9fd-a67c-482e-871f-64fb7531cc99",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-09T04:19:39.000Z"
+      },
+      {
         "variant_id": "aac5b590-f25e-4781-984f-3b74e442e369",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 2,
@@ -60610,8 +60790,8 @@
       {
         "variant_id": "edd724e6-7358-440d-a073-df0c90670e01",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-07T11:40:43.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-09T04:10:51.000Z"
       },
       {
         "variant_id": "dcc69dd2-c5b2-4242-82b1-e2b34fad072a",
@@ -60808,8 +60988,8 @@
       {
         "variant_id": "016175ce-d394-4bec-9287-0e0ed8c341c1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-11-30T08:17:08.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-09T04:17:37.000Z"
       },
       {
         "variant_id": "89ebf0fd-78d5-4a28-9ae6-26041ef957c1",
@@ -62824,8 +63004,8 @@
       {
         "variant_id": "8b2e5f5b-90b8-448e-afdc-82ebd7c3ad9c",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-10-15T12:16:24.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-09T02:45:23.000Z"
       },
       {
         "variant_id": "a18fe11c-df5f-4e33-9394-d2c6caf2b4da",
@@ -63448,8 +63628,8 @@
       {
         "variant_id": "0f2019c7-835e-4649-b3d8-334b8f8ad3af",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-11-13T04:11:50.000Z"
+        "in_stock": 3,
+        "updated_at": "2026-12-09T04:24:17.000Z"
       },
       {
         "variant_id": "f55464fb-1aaa-4ad2-a3b5-4204c3dc1474",
@@ -63484,8 +63664,8 @@
       {
         "variant_id": "4029408a-d3db-4381-92e2-f3240de6604b",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-11-23T05:16:20.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-09T04:18:31.000Z"
       },
       {
         "variant_id": "1fbf1925-ab35-4c7a-8a42-6980f9ede78e",
@@ -63730,8 +63910,8 @@
       {
         "variant_id": "cf8c7a08-8f2c-43b4-b514-cf0911bece29",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-04-23T12:05:14.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-09T02:44:48.000Z"
       },
       {
         "variant_id": "2103d521-8dc6-4372-976e-5f09b0d51c21",
@@ -64342,8 +64522,8 @@
       {
         "variant_id": "bb329754-da5b-45f5-9885-ad21eebc4655",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 3,
-        "updated_at": "2026-10-01T12:02:15.000Z"
+        "in_stock": 5,
+        "updated_at": "2026-12-09T04:23:40.000Z"
       },
       {
         "variant_id": "a744dd2f-4d6d-46c3-b371-c1a1af45951a",
@@ -64762,8 +64942,8 @@
       {
         "variant_id": "ef3fcc4b-08ee-4850-b10e-67a6f033f0e6",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-11-24T11:02:25.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-09T03:59:11.000Z"
       },
       {
         "variant_id": "f74a1112-d2f4-4933-a1ee-6c94c1acaff2",
@@ -66514,8 +66694,8 @@
       {
         "variant_id": "c6c851a9-c38f-4d59-8f59-5a3772265232",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-07T05:21:12.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-09T04:25:45.000Z"
       },
       {
         "variant_id": "7df1f40d-40ff-4c08-b5cd-fff10b464b90",
@@ -66586,8 +66766,8 @@
       {
         "variant_id": "c4aad36e-4c90-4daf-8470-d06cdd6473d5",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 4,
-        "updated_at": "2026-12-07T05:16:48.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-09T04:40:58.000Z"
       },
       {
         "variant_id": "974d7810-195d-42c1-8af6-63e41873353b",
@@ -66621,5 +66801,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-09 03:29:37"
+  "last_updated": "2026-12-09 11:50:30"
 }
