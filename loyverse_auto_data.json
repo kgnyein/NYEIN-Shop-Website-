@@ -63718,8 +63718,8 @@
       {
         "variant_id": "107eacd5-e93c-4c92-9512-36bad1f4b6b1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-06T04:01:13.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-10T10:23:05.000Z"
       },
       {
         "variant_id": "01a54102-891b-434e-9c0d-02102f6bcec7",
@@ -66238,8 +66238,8 @@
       {
         "variant_id": "0750295e-10f5-4d8b-a813-282f64f654d1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 4,
-        "updated_at": "2026-12-04T04:43:39.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-10T10:23:05.000Z"
       },
       {
         "variant_id": "d76609fb-7b0c-42cf-aae7-c2a88dae400d",
@@ -66801,5 +66801,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-10 14:56:12"
+  "last_updated": "2026-12-11 08:15:46"
 }
