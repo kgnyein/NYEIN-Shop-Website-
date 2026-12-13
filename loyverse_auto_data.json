@@ -2,6 +2,168 @@
   "items": {
     "items": [
       {
+        "id": "2147fbb8-5f30-43b5-ac91-eba3feea17d2",
+        "handle": "rf4-motherboard-fixture-rt-ft02",
+        "reference_id": null,
+        "item_name": "RF4 Motherboard Fixture RT-FT02",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "6cff14ba-139d-45e0-b047-563ecb2fb0ab",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": "https://api.loyverse.com/image/2147fbb8-5f30-43b5-ac91-eba3feea17d2",
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-13T12:45:19.000Z",
+        "updated_at": "2026-12-13T12:45:19.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "221690fc-4796-4123-8cce-c20a504de970",
+            "item_id": "2147fbb8-5f30-43b5-ac91-eba3feea17d2",
+            "sku": "11121",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "6973331241623",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 350.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 350.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-13T12:45:19.000Z",
+            "updated_at": "2026-12-13T12:45:19.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "60702ef8-47fe-4154-a713-6b70fc71d489",
+        "handle": "mechanic-solder-wire-1.0mm",
+        "reference_id": null,
+        "item_name": "Mechanic Solder Wire 1.0mm",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": null,
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": "https://api.loyverse.com/image/60702ef8-47fe-4154-a713-6b70fc71d489",
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-13T12:42:18.000Z",
+        "updated_at": "2026-12-13T12:42:18.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "17cbe750-9819-4690-8629-2f63fd9e504e",
+            "item_id": "60702ef8-47fe-4154-a713-6b70fc71d489",
+            "sku": "11120",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": null,
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 130.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 130.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-13T12:42:18.000Z",
+            "updated_at": "2026-12-13T12:42:18.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "8ca681fb-ae10-46e6-9777-afa858744c92",
+        "handle": "iph-13-battery-original",
+        "reference_id": null,
+        "item_name": "Iph 13 battery original",
+        "description": null,
+        "track_stock": false,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": null,
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-13T04:36:39.000Z",
+        "updated_at": "2026-12-13T04:36:39.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "26dfa220-780b-47f8-a2ec-02a03cf06eed",
+            "item_id": "8ca681fb-ae10-46e6-9777-afa858744c92",
+            "sku": "11119",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": null,
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 1100.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 1100.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": null
+              }
+            ],
+            "created_at": "2026-12-13T04:36:39.000Z",
+            "updated_at": "2026-12-13T04:36:39.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
         "id": "b6d46ad3-a84f-4f41-a934-64e816aee9d8",
         "handle": "redmi-15c-usb-board",
         "reference_id": null,
@@ -17519,7 +17681,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-09-07T11:20:12.000Z",
-        "updated_at": "2026-10-16T10:46:15.000Z",
+        "updated_at": "2026-12-13T12:39:59.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -17539,7 +17701,7 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 180.0,
+                "price": 210.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 1
@@ -60542,6 +60704,18 @@
   "inventory": {
     "inventory_levels": [
       {
+        "variant_id": "221690fc-4796-4123-8cce-c20a504de970",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 2,
+        "updated_at": "2026-12-13T12:45:18.000Z"
+      },
+      {
+        "variant_id": "17cbe750-9819-4690-8629-2f63fd9e504e",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 2,
+        "updated_at": "2026-12-13T12:42:18.000Z"
+      },
+      {
         "variant_id": "401c886d-f3c5-4803-9aa6-81d4b248c801",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 3,
@@ -60586,8 +60760,8 @@
       {
         "variant_id": "124f1848-9b98-4b08-9a54-c9809c26141d",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-07T11:42:25.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-13T09:10:01.000Z"
       },
       {
         "variant_id": "696453b7-f1d7-4694-96d6-9ae612680b77",
@@ -61018,8 +61192,8 @@
       {
         "variant_id": "c7c9f21e-9ba7-4a87-a616-22743b43a351",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-11-04T12:16:49.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-13T03:52:18.000Z"
       },
       {
         "variant_id": "3512a48a-179e-4db3-a066-7e4239c489db",
@@ -62056,8 +62230,8 @@
       {
         "variant_id": "a28461c3-86b7-446e-ab9c-c2109c0042d5",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 3,
-        "updated_at": "2026-09-22T11:46:28.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-13T09:10:01.000Z"
       },
       {
         "variant_id": "5825cd45-51fb-4613-a613-555f90b53437",
@@ -62368,8 +62542,8 @@
       {
         "variant_id": "33c952b4-5b1b-4120-ab1a-1a027c4a2ac0",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-02T13:17:06.000Z"
+        "in_stock": 4,
+        "updated_at": "2026-12-13T12:39:59.000Z"
       },
       {
         "variant_id": "ec867d9f-b519-41bb-b15f-8aa9f3ec9391",
@@ -62908,8 +63082,8 @@
       {
         "variant_id": "87ede42e-b3c0-4974-b475-0d22117bed1f",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-10-23T11:22:16.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-13T09:10:51.000Z"
       },
       {
         "variant_id": "fb3a01da-143d-48f9-a0b3-6b78d0dfbfab",
@@ -64234,8 +64408,8 @@
       {
         "variant_id": "821c4619-c6bb-4201-b6a2-34b78287ed8d",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 8,
-        "updated_at": "2026-12-12T11:41:38.000Z"
+        "in_stock": 7,
+        "updated_at": "2026-12-13T12:39:24.000Z"
       },
       {
         "variant_id": "a6883cd9-80f2-40bb-90ea-b935012e952d",
@@ -64270,8 +64444,8 @@
       {
         "variant_id": "6608ca6d-bda1-41c3-b8cc-349e97ffb5b1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 3,
-        "updated_at": "2026-08-25T06:44:31.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-13T03:35:08.000Z"
       },
       {
         "variant_id": "4693c35d-2295-4366-9422-e2235e8bd530",
@@ -64684,8 +64858,8 @@
       {
         "variant_id": "f3aad3e5-0030-4b3b-b57f-075e72210708",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-11-22T05:57:31.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-13T05:30:33.000Z"
       },
       {
         "variant_id": "33bd8735-58c9-4a4d-80c7-cf533360cada",
@@ -64792,8 +64966,8 @@
       {
         "variant_id": "3ff50d39-653a-4b8f-afde-a8af7bc62f56",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 3,
-        "updated_at": "2026-12-03T02:28:08.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-13T06:00:43.000Z"
       },
       {
         "variant_id": "37deb6d1-0be8-4ffb-b883-12577cacd3b2",
@@ -65110,8 +65284,8 @@
       {
         "variant_id": "4b460219-06f3-4e5e-adf3-7e7a705da7b9",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-07T07:45:11.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-13T09:08:26.000Z"
       },
       {
         "variant_id": "303084d7-2739-4056-8125-da7d13f30d39",
@@ -65752,8 +65926,8 @@
       {
         "variant_id": "cd848d45-8bbf-4f10-9183-7ad6a4db037b",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 7,
-        "updated_at": "2026-12-03T10:25:57.000Z"
+        "in_stock": 6,
+        "updated_at": "2026-12-13T03:34:10.000Z"
       },
       {
         "variant_id": "ba5fe885-4b13-464b-a932-3fe10598810c",
@@ -66077,7 +66251,7 @@
         "variant_id": "18279df2-b97e-4b04-9e09-712556874921",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 2,
-        "updated_at": "2026-11-03T07:48:22.000Z"
+        "updated_at": "2026-12-13T08:08:21.000Z"
       },
       {
         "variant_id": "55cf1311-807c-433f-9b62-63cac0ea722d",
@@ -66172,8 +66346,8 @@
       {
         "variant_id": "e4e72f66-5f59-4334-a27f-7e9beb266479",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 3,
-        "updated_at": "2026-11-18T08:17:24.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-13T03:35:08.000Z"
       },
       {
         "variant_id": "9d808949-14c8-4738-a2ba-20eaddc9449d",
@@ -66801,5 +66975,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-13 07:13:24"
+  "last_updated": "2026-12-13 20:28:23"
 }
