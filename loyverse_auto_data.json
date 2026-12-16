@@ -2,6 +2,384 @@
   "items": {
     "items": [
       {
+        "id": "8db5ee78-8eb6-49b6-a78e-de2dd1670d8c",
+        "handle": "ma-ant-gluing-gun",
+        "reference_id": null,
+        "item_name": "Ma Ant Gluing Gun",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "6cff14ba-139d-45e0-b047-563ecb2fb0ab",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-16T12:53:46.000Z",
+        "updated_at": "2026-12-16T12:53:46.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "9228a5ea-d9f3-4389-ba5e-b6687f2536fd",
+            "item_id": "8db5ee78-8eb6-49b6-a78e-de2dd1670d8c",
+            "sku": "11133",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": null,
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 150.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 150.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-16T12:53:46.000Z",
+            "updated_at": "2026-12-16T12:53:46.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "95d44247-6ed5-4d06-8a30-3dc08efc0953",
+        "handle": "ma-ant-scraper",
+        "reference_id": null,
+        "item_name": "Ma Ant Scraper",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "6cff14ba-139d-45e0-b047-563ecb2fb0ab",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-16T12:49:50.000Z",
+        "updated_at": "2026-12-16T12:49:50.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "fb47514f-e464-43a4-b368-56957cd24921",
+            "item_id": "95d44247-6ed5-4d06-8a30-3dc08efc0953",
+            "sku": "11132",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "976213450304",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 35.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 35.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-16T12:49:50.000Z",
+            "updated_at": "2026-12-16T12:49:50.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "fae53851-0f16-48f8-82d4-7b1bde99fccd",
+        "handle": "iph-12-pro-max-mah-+-kongco",
+        "reference_id": null,
+        "item_name": "Iph 12 pro max Mah + Kongco",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "ffaf30cf-88cc-4f86-a430-b284da9ed43a",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREEN",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-16T12:48:28.000Z",
+        "updated_at": "2026-12-16T12:48:28.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "c558006f-2dd6-49e9-b31b-1b49f96133ed",
+            "item_id": "fae53851-0f16-48f8-82d4-7b1bde99fccd",
+            "sku": "11131",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "Https://appdb.tisi.go.th/Q/I.php?d=2176434080",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 0.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 0.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-16T12:48:28.000Z",
+            "updated_at": "2026-12-16T12:48:28.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "edfbc8ec-bdc1-480c-a62d-82863760631c",
+        "handle": "relife-manual-gluing-gun-rl-062c",
+        "reference_id": null,
+        "item_name": "Relife Manual Gluing Gun RL-062C",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "6cff14ba-139d-45e0-b047-563ecb2fb0ab",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-16T12:47:10.000Z",
+        "updated_at": "2026-12-16T12:47:10.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "f8ee1dc0-9bd2-4728-9dd8-0f095148a80f",
+            "item_id": "edfbc8ec-bdc1-480c-a62d-82863760631c",
+            "sku": "11130",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "6941590208305",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 135.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 135.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-16T12:47:10.000Z",
+            "updated_at": "2026-12-16T12:47:10.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "06b45bcb-9381-4ac9-b7e4-71b6f64306e3",
+        "handle": "relife-manual-gluing-tool-rl-062f",
+        "reference_id": null,
+        "item_name": "Relife Manual Gluing Tool RL-062F",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "6cff14ba-139d-45e0-b047-563ecb2fb0ab",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-16T12:46:06.000Z",
+        "updated_at": "2026-12-16T12:46:06.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "40bf4e41-7ece-4e4b-98ef-aadc2a2e1567",
+            "item_id": "06b45bcb-9381-4ac9-b7e4-71b6f64306e3",
+            "sku": "11129",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "6941590209746",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 50.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 50.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-16T12:46:06.000Z",
+            "updated_at": "2026-12-16T12:46:06.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "3d2ee76c-f24b-42c1-b55c-bba2bd1f0d2e",
+        "handle": "oppo-a6c-/c83/c100-5g/c100i-4g/narzo-100-lite-5g-kbs",
+        "reference_id": null,
+        "item_name": "Oppo A6C /C83/C100 5G/C100i 4G/Narzo 100 lite 5G KBS",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "da709465-273d-4229-9e63-b3c1cd4c7842",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-16T12:09:26.000Z",
+        "updated_at": "2026-12-16T12:09:26.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "629fcd0f-4997-4007-8ab6-d0f3bbc2d551",
+            "item_id": "3d2ee76c-f24b-42c1-b55c-bba2bd1f0d2e",
+            "sku": "11128",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "6A01PAV04",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 530.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 530.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-16T12:09:26.000Z",
+            "updated_at": "2026-12-16T12:09:26.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "8ed9c5e5-6dd3-462e-987b-c464ed86f1ba",
+        "handle": "hot-60i-5g",
+        "reference_id": null,
+        "item_name": "Hot 60i 5G",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "da709465-273d-4229-9e63-b3c1cd4c7842",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-16T12:01:47.000Z",
+        "updated_at": "2026-12-16T12:01:47.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "8a9dba5e-9aff-4a4d-9035-4cdc172822f4",
+            "item_id": "8ed9c5e5-6dd3-462e-987b-c464ed86f1ba",
+            "sku": "10332",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "QC-INFNIX041",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 490.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 490.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-16T12:01:47.000Z",
+            "updated_at": "2026-12-16T12:01:47.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
         "id": "cea28e0c-8076-477f-a4ec-020d8cd38499",
         "handle": "t12-pro-ခဲကောက်လက်ကိုင်",
         "reference_id": null,
@@ -27293,7 +27671,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-08-20T13:25:28.000Z",
-        "updated_at": "2026-11-24T11:00:53.000Z",
+        "updated_at": "2026-12-16T11:58:47.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -27304,7 +27682,7 @@
             "option1_value": null,
             "option2_value": null,
             "option3_value": null,
-            "barcode": "CP-YP-OP009",
+            "barcode": "CP-YP-OP009-1",
             "cost": 0.0,
             "purchase_cost": null,
             "default_pricing_type": "FIXED",
@@ -27320,7 +27698,7 @@
               }
             ],
             "created_at": "2026-08-20T13:25:28.000Z",
-            "updated_at": "2026-10-05T10:47:27.000Z",
+            "updated_at": "2026-12-16T11:58:47.000Z",
             "deleted_at": null
           }
         ]
@@ -31667,7 +32045,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-06-10T12:22:41.000Z",
-        "updated_at": "2026-11-24T11:02:37.000Z",
+        "updated_at": "2026-12-16T11:54:34.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -42145,7 +42523,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-11-01T10:41:38.000Z",
-        "updated_at": "2026-10-29T02:56:45.000Z",
+        "updated_at": "2026-12-16T11:58:08.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -42156,7 +42534,7 @@
             "option1_value": null,
             "option2_value": null,
             "option3_value": null,
-            "barcode": null,
+            "barcode": "GSY-VI031",
             "cost": 0.0,
             "purchase_cost": null,
             "default_pricing_type": "FIXED",
@@ -42172,7 +42550,7 @@
               }
             ],
             "created_at": "2025-11-01T10:41:38.000Z",
-            "updated_at": "2026-10-29T02:56:45.000Z",
+            "updated_at": "2026-12-16T11:58:08.000Z",
             "deleted_at": null
           }
         ]
@@ -47761,7 +48139,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-07-03T12:00:18.000Z",
-        "updated_at": "2026-11-24T11:03:03.000Z",
+        "updated_at": "2026-12-16T11:54:02.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -54997,7 +55375,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-02-06T03:04:38.000Z",
-        "updated_at": "2026-11-20T11:05:25.000Z",
+        "updated_at": "2026-12-16T11:58:59.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -55591,7 +55969,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-01-12T04:50:46.000Z",
-        "updated_at": "2026-11-20T11:04:36.000Z",
+        "updated_at": "2026-12-16T11:54:16.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -57967,7 +58345,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2024-11-19T11:45:29.000Z",
-        "updated_at": "2026-10-15T12:04:13.000Z",
+        "updated_at": "2026-12-16T11:59:15.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -60974,6 +61352,48 @@
   "inventory": {
     "inventory_levels": [
       {
+        "variant_id": "9228a5ea-d9f3-4389-ba5e-b6687f2536fd",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-16T12:53:45.000Z"
+      },
+      {
+        "variant_id": "fb47514f-e464-43a4-b368-56957cd24921",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 2,
+        "updated_at": "2026-12-16T12:49:50.000Z"
+      },
+      {
+        "variant_id": "c558006f-2dd6-49e9-b31b-1b49f96133ed",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-16T12:48:28.000Z"
+      },
+      {
+        "variant_id": "f8ee1dc0-9bd2-4728-9dd8-0f095148a80f",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 2,
+        "updated_at": "2026-12-16T12:47:10.000Z"
+      },
+      {
+        "variant_id": "40bf4e41-7ece-4e4b-98ef-aadc2a2e1567",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-16T12:46:06.000Z"
+      },
+      {
+        "variant_id": "629fcd0f-4997-4007-8ab6-d0f3bbc2d551",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 2,
+        "updated_at": "2026-12-16T12:09:26.000Z"
+      },
+      {
+        "variant_id": "8a9dba5e-9aff-4a4d-9035-4cdc172822f4",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 2,
+        "updated_at": "2026-12-16T12:01:46.000Z"
+      },
+      {
         "variant_id": "a4fb0f20-df42-48cf-b2bf-54a212a69b3a",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 1,
@@ -61354,8 +61774,8 @@
       {
         "variant_id": "d3716b7d-deee-49f0-a0ed-692abfad14c8",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-11-14T04:51:33.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-16T07:54:55.000Z"
       },
       {
         "variant_id": "457fcfa8-abad-4d2b-af59-e4a749219727",
@@ -62866,8 +63286,8 @@
       {
         "variant_id": "2b6dc0ab-769a-453e-a42b-5fe04c1b608a",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-10T05:19:49.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-16T08:55:21.000Z"
       },
       {
         "variant_id": "b578d435-3314-4127-9273-9c339a9499b4",
@@ -63772,8 +64192,8 @@
       {
         "variant_id": "8c1c070c-1de0-4ce7-80ce-b75b683a5826",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-12T06:58:10.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-16T11:58:47.000Z"
       },
       {
         "variant_id": "ee1f40d4-62d3-41a4-a2c8-5abaeeead430",
@@ -63808,8 +64228,8 @@
       {
         "variant_id": "983456d1-2ebe-4385-86d3-da4809d7eb2d",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-04T06:54:03.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-16T11:27:15.000Z"
       },
       {
         "variant_id": "56c6377b-bf78-443b-b10f-e00915f3be9d",
@@ -64168,8 +64588,8 @@
       {
         "variant_id": "cefe1952-2f0d-4643-9379-1649347f89e4",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-02T04:04:42.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-16T11:15:53.000Z"
       },
       {
         "variant_id": "79b964b2-ff9e-4c87-8ca8-ea5ba6e41190",
@@ -64192,8 +64612,8 @@
       {
         "variant_id": "107eacd5-e93c-4c92-9512-36bad1f4b6b1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-10T10:23:05.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-16T11:54:34.000Z"
       },
       {
         "variant_id": "01a54102-891b-434e-9c0d-02102f6bcec7",
@@ -64414,8 +64834,8 @@
       {
         "variant_id": "de922b7c-bb83-4ff1-aefd-5e2b115f1d5e",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 3,
-        "updated_at": "2026-10-19T03:33:31.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-16T11:24:04.000Z"
       },
       {
         "variant_id": "fbc4adae-58bb-499b-8933-ce41615538bc",
@@ -64714,8 +65134,8 @@
       {
         "variant_id": "a6883cd9-80f2-40bb-90ea-b935012e952d",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-11-22T02:36:30.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-16T08:55:59.000Z"
       },
       {
         "variant_id": "e30f1e6f-72a1-49b1-aa78-2cf6b056ae61",
@@ -65314,8 +65734,8 @@
       {
         "variant_id": "cb6a82fe-1e60-4c3c-925f-959054c7d5e0",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-12T03:17:19.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-16T11:58:08.000Z"
       },
       {
         "variant_id": "14b27b4c-4873-4aef-87c7-d1b584337142",
@@ -65434,8 +65854,8 @@
       {
         "variant_id": "be286d85-50ad-4312-9057-86f032da93d5",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-10-19T03:52:11.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-16T10:33:07.000Z"
       },
       {
         "variant_id": "13425e2f-aa16-4ff0-b1c1-753903999feb",
@@ -65902,8 +66322,8 @@
       {
         "variant_id": "d4389406-8be2-4bd1-b90e-7b0a4ec66899",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-15T04:52:32.000Z"
+        "in_stock": 3,
+        "updated_at": "2026-12-16T11:54:02.000Z"
       },
       {
         "variant_id": "0e213af5-12f8-4afb-aa55-2a185f08702d",
@@ -66226,8 +66646,8 @@
       {
         "variant_id": "cd848d45-8bbf-4f10-9183-7ad6a4db037b",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 6,
-        "updated_at": "2026-12-13T03:34:10.000Z"
+        "in_stock": 5,
+        "updated_at": "2026-12-16T11:27:15.000Z"
       },
       {
         "variant_id": "ba5fe885-4b13-464b-a932-3fe10598810c",
@@ -66550,8 +66970,8 @@
       {
         "variant_id": "18279df2-b97e-4b04-9e09-712556874921",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-13T08:08:21.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-16T11:15:15.000Z"
       },
       {
         "variant_id": "55cf1311-807c-433f-9b62-63cac0ea722d",
@@ -66562,8 +66982,8 @@
       {
         "variant_id": "7bb48233-f7ad-4f4b-9611-753470139dda",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-06T10:03:02.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-16T10:10:15.000Z"
       },
       {
         "variant_id": "8d15a34d-f9f1-4c66-8ff6-6f7dcaa1d99e",
@@ -66652,8 +67072,8 @@
       {
         "variant_id": "9d808949-14c8-4738-a2ba-20eaddc9449d",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-11T05:48:22.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-16T11:58:59.000Z"
       },
       {
         "variant_id": "be29c64f-b3e9-478a-af64-9fa26988d0e9",
@@ -66712,8 +67132,8 @@
       {
         "variant_id": "0750295e-10f5-4d8b-a813-282f64f654d1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-12T05:01:31.000Z"
+        "in_stock": 5,
+        "updated_at": "2026-12-16T11:54:16.000Z"
       },
       {
         "variant_id": "d76609fb-7b0c-42cf-aae7-c2a88dae400d",
@@ -66946,8 +67366,8 @@
       {
         "variant_id": "7f445552-0b23-4092-869a-b3f042192753",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-12T06:57:51.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-16T11:59:15.000Z"
       },
       {
         "variant_id": "ab7f47cc-315e-4d62-89eb-7df9ea0238bd",
@@ -67275,5 +67695,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-16 14:03:32"
+  "last_updated": "2026-12-17 01:00:23"
 }
