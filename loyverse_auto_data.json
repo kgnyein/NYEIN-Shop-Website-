@@ -2,6 +2,114 @@
   "items": {
     "items": [
       {
+        "id": "97a7502d-7457-412e-97cd-6f02d479dad8",
+        "handle": "samsung-a53-5g-body-blue",
+        "reference_id": null,
+        "item_name": "Samsung A53 5G body blue",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": null,
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-17T12:34:59.000Z",
+        "updated_at": "2026-12-17T12:34:59.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "f86d3d50-90a3-4fe8-b1fe-29c53f5a4578",
+            "item_id": "97a7502d-7457-412e-97cd-6f02d479dad8",
+            "sku": "11135",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "0312186",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 160.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 160.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-17T12:35:00.000Z",
+            "updated_at": "2026-12-17T12:35:00.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "c8935f1d-b28f-46cb-8443-a91cf9154187",
+        "handle": "iph-15-pro-max-back-glass-natural-titanium",
+        "reference_id": null,
+        "item_name": "Iph 15 pro max back glass Natural titanium",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": null,
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-17T12:19:32.000Z",
+        "updated_at": "2026-12-17T12:19:32.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "ac00f0e5-7afb-431d-9cc8-a730fedafcab",
+            "item_id": "c8935f1d-b28f-46cb-8443-a91cf9154187",
+            "sku": "11134",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": null,
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 350.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 350.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-17T12:19:33.000Z",
+            "updated_at": "2026-12-17T12:19:33.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
         "id": "8db5ee78-8eb6-49b6-a78e-de2dd1670d8c",
         "handle": "ma-ant-gluing-gun",
         "reference_id": null,
@@ -46195,7 +46303,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-07-23T02:40:08.000Z",
-        "updated_at": "2026-11-24T10:59:45.000Z",
+        "updated_at": "2026-12-17T12:17:23.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -55969,7 +56077,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-01-12T04:50:46.000Z",
-        "updated_at": "2026-12-16T11:54:16.000Z",
+        "updated_at": "2026-12-17T12:17:09.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -59371,7 +59479,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2024-11-09T05:23:26.000Z",
-        "updated_at": "2026-10-28T03:14:45.000Z",
+        "updated_at": "2026-12-17T12:18:18.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -59382,7 +59490,7 @@
             "option1_value": null,
             "option2_value": null,
             "option3_value": null,
-            "barcode": "008546",
+            "barcode": "QC-INFNIX026",
             "cost": 0.0,
             "purchase_cost": 0.0,
             "default_pricing_type": "FIXED",
@@ -59398,7 +59506,7 @@
               }
             ],
             "created_at": "2024-11-09T05:23:26.000Z",
-            "updated_at": "2026-09-27T07:52:44.000Z",
+            "updated_at": "2026-12-17T12:18:18.000Z",
             "deleted_at": null
           }
         ]
@@ -61352,6 +61460,18 @@
   "inventory": {
     "inventory_levels": [
       {
+        "variant_id": "f86d3d50-90a3-4fe8-b1fe-29c53f5a4578",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-17T12:35:00.000Z"
+      },
+      {
+        "variant_id": "ac00f0e5-7afb-431d-9cc8-a730fedafcab",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-17T12:19:33.000Z"
+      },
+      {
         "variant_id": "9228a5ea-d9f3-4389-ba5e-b6687f2536fd",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 1,
@@ -62236,8 +62356,8 @@
       {
         "variant_id": "9ae6de8e-867c-4412-a8cf-13e723874190",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-10-22T12:29:27.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-17T10:51:06.000Z"
       },
       {
         "variant_id": "53fde26e-6ac8-46cb-80ef-40b3ff019013",
@@ -63262,8 +63382,8 @@
       {
         "variant_id": "33c952b4-5b1b-4120-ab1a-1a027c4a2ac0",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 4,
-        "updated_at": "2026-12-13T12:39:59.000Z"
+        "in_stock": 3,
+        "updated_at": "2026-12-17T08:37:59.000Z"
       },
       {
         "variant_id": "ec867d9f-b519-41bb-b15f-8aa9f3ec9391",
@@ -64522,8 +64642,8 @@
       {
         "variant_id": "0f2019c7-835e-4649-b3d8-334b8f8ad3af",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 3,
-        "updated_at": "2026-12-09T04:24:17.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-17T07:46:42.000Z"
       },
       {
         "variant_id": "f55464fb-1aaa-4ad2-a3b5-4204c3dc1474",
@@ -64786,8 +64906,8 @@
       {
         "variant_id": "37783ea5-207f-4918-9e81-dd6987867074",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-06T02:57:16.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-17T09:09:49.000Z"
       },
       {
         "variant_id": "9531ac4e-9e1d-4c5b-9b2a-8a5563f79a31",
@@ -64912,8 +65032,8 @@
       {
         "variant_id": "bdd9e28d-ff25-4bb5-9fca-ea4b5a5819b8",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 4,
-        "updated_at": "2026-12-16T04:13:08.000Z"
+        "in_stock": 3,
+        "updated_at": "2026-12-17T08:24:34.000Z"
       },
       {
         "variant_id": "13c51e1f-e1db-4af8-82d0-07d69dddca74",
@@ -65260,8 +65380,8 @@
       {
         "variant_id": "143620fb-6ae1-407d-9d8c-4d8f6b035c59",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-10-02T07:28:10.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-17T07:33:47.000Z"
       },
       {
         "variant_id": "5048d02c-cd51-473e-b972-875b9fd5a229",
@@ -66106,8 +66226,8 @@
       {
         "variant_id": "e22877c0-5c70-4be1-8725-bc03c695b0d9",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-15T07:21:23.000Z"
+        "in_stock": 3,
+        "updated_at": "2026-12-17T12:17:23.000Z"
       },
       {
         "variant_id": "964ebe26-f711-4e3e-81c4-9c517be812e6",
@@ -66496,8 +66616,8 @@
       {
         "variant_id": "0112f6e5-4160-4ea6-bcbe-0e32e0b434e2",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-17T05:38:39.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-17T08:24:34.000Z"
       },
       {
         "variant_id": "d9abab77-924a-4b83-bda4-1c53b9448971",
@@ -66556,8 +66676,8 @@
       {
         "variant_id": "d860fafd-43fd-4d8a-bc5f-ffb8359f4723",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 4,
-        "updated_at": "2026-12-17T05:41:42.000Z"
+        "in_stock": 3,
+        "updated_at": "2026-12-17T08:37:59.000Z"
       },
       {
         "variant_id": "c81eee3d-fe85-4477-8a37-cff89e89f11f",
@@ -67132,8 +67252,8 @@
       {
         "variant_id": "0750295e-10f5-4d8b-a813-282f64f654d1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 4,
-        "updated_at": "2026-12-17T05:41:34.000Z"
+        "in_stock": 9,
+        "updated_at": "2026-12-17T12:17:09.000Z"
       },
       {
         "variant_id": "d76609fb-7b0c-42cf-aae7-c2a88dae400d",
@@ -67480,8 +67600,8 @@
       {
         "variant_id": "7d6c837a-9838-40b7-ab66-65de8cfa6811",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-12T05:02:10.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-17T12:18:18.000Z"
       },
       {
         "variant_id": "2878cebe-5f44-40dd-8282-eb2946428635",
@@ -67558,8 +67678,8 @@
       {
         "variant_id": "4e7fff3b-ef04-474f-8a78-a3e2f9d47398",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-11-20T10:58:10.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-17T10:50:21.000Z"
       },
       {
         "variant_id": "80f0fe21-059c-42b5-b6b4-5ad152c7fa19",
@@ -67660,8 +67780,8 @@
       {
         "variant_id": "c4aad36e-4c90-4daf-8470-d06cdd6473d5",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 5,
-        "updated_at": "2026-12-11T10:04:51.000Z"
+        "in_stock": 4,
+        "updated_at": "2026-12-17T07:46:35.000Z"
       },
       {
         "variant_id": "974d7810-195d-42c1-8af6-63e41873353b",
@@ -67672,8 +67792,8 @@
       {
         "variant_id": "dbe9ac08-6c32-4e15-99c2-b4161789bbb3",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-11-16T10:29:34.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-17T09:09:00.000Z"
       },
       {
         "variant_id": "2320860a-cc67-475c-9b34-f21d3d7b1816",
@@ -67695,5 +67815,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-17 13:15:19"
+  "last_updated": "2026-12-17 20:22:55"
 }
