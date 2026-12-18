@@ -2,6 +2,168 @@
   "items": {
     "items": [
       {
+        "id": "72b95f20-6b5a-4f3d-873c-e2078f5d2402",
+        "handle": "mechanic-ir10-pro",
+        "reference_id": null,
+        "item_name": "Mechanic iR10 pro",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "6cff14ba-139d-45e0-b047-563ecb2fb0ab",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-18T12:09:21.000Z",
+        "updated_at": "2026-12-18T12:09:21.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "e180c674-d46a-4466-8c40-1cb49160fe41",
+            "item_id": "72b95f20-6b5a-4f3d-873c-e2078f5d2402",
+            "sku": "11138",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "942174891906",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 400.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 400.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-18T12:09:21.000Z",
+            "updated_at": "2026-12-18T12:09:21.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "ffa17571-37e1-410f-b30a-0632bb741c75",
+        "handle": "mechanic-screwdriver-es240",
+        "reference_id": null,
+        "item_name": "Mechanic Screwdriver ES240",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "6cff14ba-139d-45e0-b047-563ecb2fb0ab",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-18T12:06:19.000Z",
+        "updated_at": "2026-12-18T12:06:19.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "d24988a8-4662-4770-b385-268869ba010e",
+            "item_id": "ffa17571-37e1-410f-b30a-0632bb741c75",
+            "sku": "11137",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "6942174894600",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 750.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 750.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-18T12:06:19.000Z",
+            "updated_at": "2026-12-18T12:06:19.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "9bd470b0-1f2e-48d9-9a38-c6bea8fba00e",
+        "handle": "mechanic-ic-polishing-pen-irx6",
+        "reference_id": null,
+        "item_name": "Mechanic IC polishing pen IRX6",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "6cff14ba-139d-45e0-b047-563ecb2fb0ab",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-18T12:04:57.000Z",
+        "updated_at": "2026-12-18T12:04:57.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "6ea1a52c-d313-4d37-8cf0-5c9e64cf78b9",
+            "item_id": "9bd470b0-1f2e-48d9-9a38-c6bea8fba00e",
+            "sku": "11136",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "6942174893320",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 450.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 450.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-18T12:04:58.000Z",
+            "updated_at": "2026-12-18T12:04:58.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
         "id": "97a7502d-7457-412e-97cd-6f02d479dad8",
         "handle": "samsung-a53-5g-body-blue",
         "reference_id": null,
@@ -61460,6 +61622,24 @@
   "inventory": {
     "inventory_levels": [
       {
+        "variant_id": "e180c674-d46a-4466-8c40-1cb49160fe41",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-18T12:09:21.000Z"
+      },
+      {
+        "variant_id": "d24988a8-4662-4770-b385-268869ba010e",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-18T12:06:19.000Z"
+      },
+      {
+        "variant_id": "6ea1a52c-d313-4d37-8cf0-5c9e64cf78b9",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-18T12:04:58.000Z"
+      },
+      {
         "variant_id": "f86d3d50-90a3-4fe8-b1fe-29c53f5a4578",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 1,
@@ -66226,8 +66406,8 @@
       {
         "variant_id": "e22877c0-5c70-4be1-8725-bc03c695b0d9",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-18T05:44:03.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-18T08:16:00.000Z"
       },
       {
         "variant_id": "964ebe26-f711-4e3e-81c4-9c517be812e6",
@@ -66604,8 +66784,8 @@
       {
         "variant_id": "e7181347-51f7-4095-9319-4c3aa7a19832",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-09T12:07:59.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-18T08:13:40.000Z"
       },
       {
         "variant_id": "8af33eab-ea73-4fee-a388-a52d19f3b78b",
@@ -67276,8 +67456,8 @@
       {
         "variant_id": "d342c3e3-dc74-4001-9cd4-972b39e92a45",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-10-02T11:17:49.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-18T11:14:54.000Z"
       },
       {
         "variant_id": "e9665c7a-524b-4187-9230-6b5c61dd3ac7",
@@ -67815,5 +67995,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-18 13:57:32"
+  "last_updated": "2026-12-18 20:42:35"
 }
