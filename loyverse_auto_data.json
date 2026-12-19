@@ -65212,8 +65212,8 @@
       {
         "variant_id": "bdd9e28d-ff25-4bb5-9fca-ea4b5a5819b8",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 3,
-        "updated_at": "2026-12-17T08:24:34.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-19T05:45:45.000Z"
       },
       {
         "variant_id": "13c51e1f-e1db-4af8-82d0-07d69dddca74",
@@ -65224,8 +65224,8 @@
       {
         "variant_id": "8f68ff88-c677-4c91-bb68-5a2f1830afbf",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-06T04:00:02.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-19T03:42:37.000Z"
       },
       {
         "variant_id": "4cc2a213-51d0-4541-9418-5b195696921a",
@@ -67294,8 +67294,8 @@
       {
         "variant_id": "e70829ad-230d-4af9-9f62-5f44ecee1157",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-10-31T11:06:23.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-19T03:43:12.000Z"
       },
       {
         "variant_id": "b5dad9fd-f26a-4f9b-966f-8578b2fb7bbf",
@@ -67995,5 +67995,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-19 08:18:03"
+  "last_updated": "2026-12-19 13:39:32"
 }
