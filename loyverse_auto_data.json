@@ -2,6 +2,114 @@
   "items": {
     "items": [
       {
+        "id": "219d67b7-151b-4df5-bae9-ee5ae5fec937",
+        "handle": "samsung-a03/a03s-hq-50sd",
+        "reference_id": null,
+        "item_name": "Samsung A03/A03S HQ-50SD",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "ffaf30cf-88cc-4f86-a430-b284da9ed43a",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREEN",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-19T12:10:32.000Z",
+        "updated_at": "2026-12-19T12:10:32.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "851f7501-d843-4f37-9704-c00f07d9bad0",
+            "item_id": "219d67b7-151b-4df5-bae9-ee5ae5fec937",
+            "sku": "10351",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "BT00827",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 240.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 240.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-19T12:10:33.000Z",
+            "updated_at": "2026-12-19T12:10:33.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "010a887c-c60d-47ed-a714-64f6c97d1e51",
+        "handle": "redmi-note-11-4g/note-11s-oled",
+        "reference_id": null,
+        "item_name": "Redmi Note 11 4G/Note 11S oled",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "da709465-273d-4229-9e63-b3c1cd4c7842",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-19T11:52:15.000Z",
+        "updated_at": "2026-12-19T11:52:15.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "deee0956-9c49-42e1-9e4d-d08d7f8863ee",
+            "item_id": "010a887c-c60d-47ed-a714-64f6c97d1e51",
+            "sku": "11139",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "TL01411",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 1050.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 1050.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-19T11:52:16.000Z",
+            "updated_at": "2026-12-19T11:52:16.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
         "id": "72b95f20-6b5a-4f3d-873c-e2078f5d2402",
         "handle": "mechanic-ir10-pro",
         "reference_id": null,
@@ -5515,7 +5623,7 @@
         "reference_id": null,
         "item_name": "Note 13 pro+/Note 14 pro/Note 14 pro+ Trojan",
         "description": null,
-        "track_stock": false,
+        "track_stock": true,
         "sold_by_weight": false,
         "is_composite": false,
         "use_production": false,
@@ -5531,7 +5639,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-11-06T12:00:44.000Z",
-        "updated_at": "2026-12-08T10:13:29.000Z",
+        "updated_at": "2026-12-19T11:57:01.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -5551,10 +5659,10 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 1300.0,
+                "price": 1250.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
-                "low_stock": null
+                "low_stock": 0
               }
             ],
             "created_at": "2026-11-06T12:00:44.000Z",
@@ -5747,7 +5855,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-11-06T11:51:20.000Z",
-        "updated_at": "2026-12-07T12:01:27.000Z",
+        "updated_at": "2026-12-19T12:01:39.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -5767,7 +5875,7 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 580.0,
+                "price": 550.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 0
@@ -15899,7 +16007,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-09-20T06:47:04.000Z",
-        "updated_at": "2026-09-20T06:47:04.000Z",
+        "updated_at": "2026-12-19T11:53:53.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -15910,7 +16018,7 @@
             "option1_value": null,
             "option2_value": null,
             "option3_value": null,
-            "barcode": "002240",
+            "barcode": "TL02455",
             "cost": 0.0,
             "purchase_cost": null,
             "default_pricing_type": "FIXED",
@@ -15919,14 +16027,14 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 1250.0,
+                "price": 1350.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 0
               }
             ],
             "created_at": "2026-09-20T06:47:04.000Z",
-            "updated_at": "2026-09-20T06:47:04.000Z",
+            "updated_at": "2026-12-19T11:53:53.000Z",
             "deleted_at": null
           }
         ]
@@ -30677,7 +30785,7 @@
         "id": "e38481c8-7c42-4dd3-810b-cea265e2c8ae",
         "handle": "iph-13-promax-flash",
         "reference_id": null,
-        "item_name": "Iph 13 battery 777",
+        "item_name": "Iph 13 battery Mah+",
         "description": null,
         "track_stock": true,
         "sold_by_weight": false,
@@ -30695,7 +30803,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-07-08T11:46:35.000Z",
-        "updated_at": "2026-11-22T12:08:58.000Z",
+        "updated_at": "2026-12-19T12:03:07.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -30706,7 +30814,7 @@
             "option1_value": null,
             "option2_value": null,
             "option3_value": null,
-            "barcode": "027141",
+            "barcode": "BT01112",
             "cost": 0.0,
             "purchase_cost": null,
             "default_pricing_type": "FIXED",
@@ -30715,14 +30823,14 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 380.0,
+                "price": 460.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 0
               }
             ],
             "created_at": "2026-07-08T11:46:35.000Z",
-            "updated_at": "2026-10-11T11:57:37.000Z",
+            "updated_at": "2026-12-19T12:03:07.000Z",
             "deleted_at": null
           }
         ]
@@ -32127,60 +32235,6 @@
             ],
             "created_at": "2026-06-18T03:29:08.000Z",
             "updated_at": "2026-11-14T08:09:37.000Z",
-            "deleted_at": null
-          }
-        ]
-      },
-      {
-        "id": "1670e9ca-6e8c-4859-b857-a4bc90686054",
-        "handle": "note-13-pro+/note-14-pro/note-14-pro+",
-        "reference_id": null,
-        "item_name": "Note 13 pro+/Note 14 pro/Note 14 pro+",
-        "description": null,
-        "track_stock": true,
-        "sold_by_weight": false,
-        "is_composite": false,
-        "use_production": false,
-        "category_id": "da709465-273d-4229-9e63-b3c1cd4c7842",
-        "components": [],
-        "primary_supplier_id": null,
-        "tax_ids": [],
-        "modifier_ids": [],
-        "form": "SQUARE",
-        "color": "GREY",
-        "image_url": null,
-        "option1_name": null,
-        "option2_name": null,
-        "option3_name": null,
-        "created_at": "2026-06-17T04:05:53.000Z",
-        "updated_at": "2026-06-17T04:05:53.000Z",
-        "deleted_at": null,
-        "variants": [
-          {
-            "variant_id": "79b964b2-ff9e-4c87-8ca8-ea5ba6e41190",
-            "item_id": "1670e9ca-6e8c-4859-b857-a4bc90686054",
-            "sku": "10351",
-            "reference_variant_id": null,
-            "option1_value": null,
-            "option2_value": null,
-            "option3_value": null,
-            "barcode": "063104",
-            "cost": 0.0,
-            "purchase_cost": null,
-            "default_pricing_type": "FIXED",
-            "default_price": 1350.0,
-            "stores": [
-              {
-                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-                "pricing_type": "FIXED",
-                "price": 1350.0,
-                "available_for_sale": true,
-                "optimal_stock": null,
-                "low_stock": null
-              }
-            ],
-            "created_at": "2026-06-17T04:05:53.000Z",
-            "updated_at": "2026-06-17T04:05:53.000Z",
             "deleted_at": null
           }
         ]
@@ -45475,7 +45529,7 @@
         "id": "1181dbc7-eded-4c1f-9ebf-3972ffaccd7c",
         "handle": "iph-11-battery-gecko-premium",
         "reference_id": null,
-        "item_name": "Iph 11 Battery 777",
+        "item_name": "Iph 11 Battery Mah+",
         "description": null,
         "track_stock": true,
         "sold_by_weight": false,
@@ -45493,7 +45547,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-08-05T04:51:41.000Z",
-        "updated_at": "2026-11-14T05:01:23.000Z",
+        "updated_at": "2026-12-19T12:04:24.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -45504,7 +45558,7 @@
             "option1_value": null,
             "option2_value": null,
             "option3_value": null,
-            "barcode": "027406",
+            "barcode": "//",
             "cost": 0.0,
             "purchase_cost": null,
             "default_pricing_type": "FIXED",
@@ -45513,14 +45567,14 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 350.0,
+                "price": 420.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 1
               }
             ],
             "created_at": "2025-08-05T04:51:41.000Z",
-            "updated_at": "2026-11-14T05:01:23.000Z",
+            "updated_at": "2026-12-19T12:04:24.000Z",
             "deleted_at": null
           }
         ]
@@ -50731,7 +50785,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-05-07T11:51:01.000Z",
-        "updated_at": "2026-11-02T04:17:39.000Z",
+        "updated_at": "2026-12-19T12:12:57.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -50751,7 +50805,7 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 220.0,
+                "price": 230.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 1
@@ -54601,7 +54655,7 @@
         "id": "aa3f853a-a275-46fa-b07e-7689370cf0d1",
         "handle": "ss-a22-5g/a04/a04e/a14/a14-5g/a22s-5g-bat-org+",
         "reference_id": null,
-        "item_name": "SS A22 5G/A04/A04E/A03/A03S/A02S/A14 5G/A22S 5G BAT HQ50S",
+        "item_name": "SS A22 5G/A04/A04E/A14 4G/A22S 5G BAT",
         "description": null,
         "track_stock": true,
         "sold_by_weight": false,
@@ -54619,7 +54673,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-03-16T12:23:55.000Z",
-        "updated_at": "2026-10-12T11:27:33.000Z",
+        "updated_at": "2026-12-19T12:11:17.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -57211,7 +57265,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2024-11-22T10:04:58.000Z",
-        "updated_at": "2026-11-16T10:57:06.000Z",
+        "updated_at": "2026-12-19T12:12:10.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -60775,7 +60829,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2024-10-20T11:57:34.000Z",
-        "updated_at": "2026-10-30T04:14:47.000Z",
+        "updated_at": "2026-12-19T12:06:09.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -61622,6 +61676,18 @@
   "inventory": {
     "inventory_levels": [
       {
+        "variant_id": "851f7501-d843-4f37-9704-c00f07d9bad0",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 2,
+        "updated_at": "2026-12-19T12:10:33.000Z"
+      },
+      {
+        "variant_id": "deee0956-9c49-42e1-9e4d-d08d7f8863ee",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-19T11:52:16.000Z"
+      },
+      {
         "variant_id": "e180c674-d46a-4466-8c40-1cb49160fe41",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 1,
@@ -62186,6 +62252,12 @@
         "updated_at": "2026-12-15T04:38:36.000Z"
       },
       {
+        "variant_id": "635e2bd4-1643-4ba8-8cb5-5430faf5c0d8",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-19T11:57:01.000Z"
+      },
+      {
         "variant_id": "016175ce-d394-4bec-9287-0e0ed8c341c1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 1,
@@ -62206,8 +62278,8 @@
       {
         "variant_id": "75fa0887-775b-4249-b61f-7bfbaa1b4d73",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-14T03:47:14.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-19T12:01:39.000Z"
       },
       {
         "variant_id": "cdf3e690-b40d-461d-ba0d-c2c7430173e1",
@@ -63292,8 +63364,8 @@
       {
         "variant_id": "011c35a5-45d0-4f80-86df-57d12363f5f1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-11-28T02:38:10.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-19T11:53:53.000Z"
       },
       {
         "variant_id": "ec783697-e7ce-4ba9-bc4d-3b32e7bd81e1",
@@ -64744,8 +64816,8 @@
       {
         "variant_id": "5ba96926-fee2-4878-8fa9-ae55399b9527",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-14T10:17:20.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-19T12:03:07.000Z"
       },
       {
         "variant_id": "5b3ced38-f78e-4e8d-98a6-735247ab27eb",
@@ -64890,12 +64962,6 @@
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 0,
         "updated_at": "2026-12-16T11:15:53.000Z"
-      },
-      {
-        "variant_id": "79b964b2-ff9e-4c87-8ca8-ea5ba6e41190",
-        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-15T04:29:36.000Z"
       },
       {
         "variant_id": "d93a8746-3c62-48cd-896e-7af5048a10f4",
@@ -65200,8 +65266,8 @@
       {
         "variant_id": "8ccfeb0d-202a-4b90-a7fb-e808da071768",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-16T04:03:48.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-19T07:38:52.000Z"
       },
       {
         "variant_id": "5b9afaac-e2e0-4878-bf7a-173991fee1fc",
@@ -65224,8 +65290,8 @@
       {
         "variant_id": "8f68ff88-c677-4c91-bb68-5a2f1830afbf",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-19T03:42:37.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-19T09:09:54.000Z"
       },
       {
         "variant_id": "4cc2a213-51d0-4541-9418-5b195696921a",
@@ -65746,8 +65812,8 @@
       {
         "variant_id": "ecbf3bb4-2c99-423c-b727-80cc3b5e30cd",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": -1,
-        "updated_at": "2026-12-07T10:37:53.000Z"
+        "in_stock": -2,
+        "updated_at": "2026-12-19T09:09:27.000Z"
       },
       {
         "variant_id": "2af7a859-8389-4bee-949d-71573f01e00a",
@@ -65794,8 +65860,8 @@
       {
         "variant_id": "8b264b9c-c85d-48ec-8f69-f43729a39b68",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-14T03:47:14.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-19T08:49:59.000Z"
       },
       {
         "variant_id": "686cee2c-5d05-4e32-9ced-6a7952a10104",
@@ -66304,8 +66370,8 @@
       {
         "variant_id": "4b460219-06f3-4e5e-adf3-7e7a705da7b9",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-13T09:08:26.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-19T12:04:24.000Z"
       },
       {
         "variant_id": "303084d7-2739-4056-8125-da7d13f30d39",
@@ -66352,8 +66418,8 @@
       {
         "variant_id": "aa8e2ee0-139b-4780-8a82-5bcc453c0b26",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-10T03:56:13.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-19T08:55:36.000Z"
       },
       {
         "variant_id": "0c7d7879-8cf8-4f38-a77e-0f20d2fc4788",
@@ -66856,8 +66922,8 @@
       {
         "variant_id": "d860fafd-43fd-4d8a-bc5f-ffb8359f4723",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-18T05:53:56.000Z"
+        "in_stock": 4,
+        "updated_at": "2026-12-19T12:12:57.000Z"
       },
       {
         "variant_id": "c81eee3d-fe85-4477-8a37-cff89e89f11f",
@@ -67270,8 +67336,8 @@
       {
         "variant_id": "18279df2-b97e-4b04-9e09-712556874921",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-16T11:15:15.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-19T12:11:17.000Z"
       },
       {
         "variant_id": "55cf1311-807c-433f-9b62-63cac0ea722d",
@@ -67432,8 +67498,8 @@
       {
         "variant_id": "0750295e-10f5-4d8b-a813-282f64f654d1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 9,
-        "updated_at": "2026-12-17T12:17:09.000Z"
+        "in_stock": 8,
+        "updated_at": "2026-12-19T08:55:18.000Z"
       },
       {
         "variant_id": "d76609fb-7b0c-42cf-aae7-c2a88dae400d",
@@ -67528,8 +67594,8 @@
       {
         "variant_id": "7d039609-39c8-4bcb-ac84-9348f077d6a5",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-17T03:28:53.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-19T12:12:10.000Z"
       },
       {
         "variant_id": "ead7aff6-b170-4e08-96c3-76ca001b69f4",
@@ -67900,8 +67966,8 @@
       {
         "variant_id": "76a0e257-cd10-43d4-bce9-1b062c78bbef",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-14T08:44:46.000Z"
+        "in_stock": 3,
+        "updated_at": "2026-12-19T12:06:09.000Z"
       },
       {
         "variant_id": "9fc66d5f-e214-4b69-a9ad-ef2d4f52ee33",
@@ -67995,5 +68061,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-19 13:39:32"
+  "last_updated": "2026-12-19 19:56:11"
 }
