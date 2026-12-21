@@ -2,6 +2,60 @@
   "items": {
     "items": [
       {
+        "id": "4d1a6694-3c6a-45e7-9c35-ab9e9ec65b03",
+        "handle": "samsung-a53-5g-oled-frame",
+        "reference_id": null,
+        "item_name": "Samsung A53 5g oled frame",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": null,
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": null,
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-21T02:49:30.000Z",
+        "updated_at": "2026-12-21T02:49:30.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "1972727f-25d1-4b8f-a257-8a9cbf29a4a7",
+            "item_id": "4d1a6694-3c6a-45e7-9c35-ab9e9ec65b03",
+            "sku": "11141",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "TL02284",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 1260.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 1260.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-21T02:49:31.000Z",
+            "updated_at": "2026-12-21T02:49:31.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
         "id": "d777d1c0-0c3b-417a-98a5-6fac2dfa3690",
         "handle": "oppo-a57-usb-board",
         "reference_id": null,
@@ -61730,6 +61784,12 @@
   "inventory": {
     "inventory_levels": [
       {
+        "variant_id": "1972727f-25d1-4b8f-a257-8a9cbf29a4a7",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-21T02:49:31.000Z"
+      },
+      {
         "variant_id": "4ebb2e36-3eff-473f-a096-3b8d7b0edc5f",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 2,
@@ -67324,8 +67384,8 @@
       {
         "variant_id": "3d8afa2c-a7ec-4ffc-889c-f519e01b7d61",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-11-16T07:40:41.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-21T02:55:09.000Z"
       },
       {
         "variant_id": "06814256-de51-46dc-ada5-3ff7dc24e60b",
@@ -67948,8 +68008,8 @@
       {
         "variant_id": "89d2d55b-ac7d-4d81-a0c8-b6d53b58579b",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-11-02T02:52:46.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-21T07:04:53.000Z"
       },
       {
         "variant_id": "6e2e20ec-ad51-4d93-8fba-b10e563d8934",
@@ -68103,5 +68163,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-21 07:54:38"
+  "last_updated": "2026-12-21 13:58:45"
 }
