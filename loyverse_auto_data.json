@@ -6539,7 +6539,7 @@
         "id": "64fbadc9-f570-41fd-996a-99b73f39254e",
         "handle": "oppo-f17-pro/a92s/a93-/reno-4z-5g/reno-4-lite-blp779",
         "reference_id": null,
-        "item_name": "Oppo F17 pro/A92S/A93 /Reno 4Z 5G/Reno 4 lite blp779",
+        "item_name": "Oppo F17 pro/A92S/A93 /Reno 4Z 5G/Reno 4 lite blp 779",
         "description": null,
         "track_stock": true,
         "sold_by_weight": false,
@@ -6557,7 +6557,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-11-02T04:11:14.000Z",
-        "updated_at": "2026-11-02T04:11:14.000Z",
+        "updated_at": "2026-12-22T04:13:01.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -68163,5 +68163,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-22 06:12:55"
+  "last_updated": "2026-12-22 11:10:54"
 }
