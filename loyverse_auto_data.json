@@ -39967,7 +39967,7 @@
         "id": "81f3dd8b-bd37-444a-a8f3-367365c5a7f4",
         "handle": "note-12t-/note-12pro-/poco-x5-pro-5g-bp4j",
         "reference_id": null,
-        "item_name": "Note 12T /Note 12pro /Poco X5 pro 5G BP4k",
+        "item_name": "Note 12T /Note 12pro /Note 12 turbo/Poco X5 pro 5G BP4k",
         "description": null,
         "track_stock": true,
         "sold_by_weight": false,
@@ -39985,7 +39985,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-01-22T04:30:18.000Z",
-        "updated_at": "2026-12-07T11:59:25.000Z",
+        "updated_at": "2026-12-23T10:25:09.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -61972,8 +61972,8 @@
       {
         "variant_id": "e6f9730b-c99a-4f20-9292-5117c66b836a",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-07T11:53:17.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-23T07:43:30.000Z"
       },
       {
         "variant_id": "124f1848-9b98-4b08-9a54-c9809c26141d",
@@ -62920,8 +62920,8 @@
       {
         "variant_id": "0621eb72-1c17-408d-b240-52728512eb34",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-01T10:18:55.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-23T10:08:51.000Z"
       },
       {
         "variant_id": "72b0b537-9e8d-46a5-8df1-f866b8f71f7c",
@@ -65878,14 +65878,14 @@
       {
         "variant_id": "713926bc-c0a8-4f71-87b1-5fc82ca35550",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-07T11:59:25.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-23T10:32:14.000Z"
       },
       {
         "variant_id": "007b9d5a-cfe8-4372-8c8f-86eac8ff8819",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-15T04:39:30.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-23T07:43:29.000Z"
       },
       {
         "variant_id": "bb329754-da5b-45f5-9885-ad21eebc4655",
@@ -66946,8 +66946,8 @@
       {
         "variant_id": "ad15d7dd-fbc4-4324-a1e3-2b2cc615ae04",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-10-11T03:02:54.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-23T09:20:09.000Z"
       },
       {
         "variant_id": "e7181347-51f7-4095-9319-4c3aa7a19832",
@@ -67600,8 +67600,8 @@
       {
         "variant_id": "0750295e-10f5-4d8b-a813-282f64f654d1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 8,
-        "updated_at": "2026-12-19T08:55:18.000Z"
+        "in_stock": 7,
+        "updated_at": "2026-12-23T10:32:14.000Z"
       },
       {
         "variant_id": "d76609fb-7b0c-42cf-aae7-c2a88dae400d",
@@ -67690,8 +67690,8 @@
       {
         "variant_id": "9cf6d234-eafb-45d8-9a96-68095e22c655",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-14T08:44:56.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-23T07:34:41.000Z"
       },
       {
         "variant_id": "7d039609-39c8-4bcb-ac84-9348f077d6a5",
@@ -68122,8 +68122,8 @@
       {
         "variant_id": "3e7815f2-f144-4cea-8e62-aa2518eb78bf",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-15T06:07:23.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-23T07:34:41.000Z"
       },
       {
         "variant_id": "c4aad36e-4c90-4daf-8470-d06cdd6473d5",
@@ -68163,5 +68163,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-23 12:50:51"
+  "last_updated": "2026-12-23 20:37:54"
 }
