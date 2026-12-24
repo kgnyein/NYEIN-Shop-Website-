@@ -2,6 +2,114 @@
   "items": {
     "items": [
       {
+        "id": "e3f145c7-a9d9-417f-afe0-f095228df644",
+        "handle": "sunshine-ss-5108-10-in-1-screw",
+        "reference_id": null,
+        "item_name": "Sunshine SS-5108 10 in 1 screw",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "6cff14ba-139d-45e0-b047-563ecb2fb0ab",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": "https://api.loyverse.com/image/e3f145c7-a9d9-417f-afe0-f095228df644",
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-24T10:40:55.000Z",
+        "updated_at": "2026-12-24T10:40:55.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "093f4638-a5c1-4e95-9bcc-6070054909a3",
+            "item_id": "e3f145c7-a9d9-417f-afe0-f095228df644",
+            "sku": "11143",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "6971806512346",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 270.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 270.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": null
+              }
+            ],
+            "created_at": "2026-12-24T10:40:55.000Z",
+            "updated_at": "2026-12-24T10:40:55.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
+        "id": "b6875d84-58cc-43f5-bad2-f71993f685ce",
+        "handle": "866-camera-cleaner",
+        "reference_id": null,
+        "item_name": "866 Camera Cleaner",
+        "description": null,
+        "track_stock": true,
+        "sold_by_weight": false,
+        "is_composite": false,
+        "use_production": false,
+        "category_id": "6cff14ba-139d-45e0-b047-563ecb2fb0ab",
+        "components": [],
+        "primary_supplier_id": null,
+        "tax_ids": [],
+        "modifier_ids": [],
+        "form": "SQUARE",
+        "color": "GREY",
+        "image_url": "https://api.loyverse.com/image/b6875d84-58cc-43f5-bad2-f71993f685ce",
+        "option1_name": null,
+        "option2_name": null,
+        "option3_name": null,
+        "created_at": "2026-12-24T10:24:26.000Z",
+        "updated_at": "2026-12-24T10:24:26.000Z",
+        "deleted_at": null,
+        "variants": [
+          {
+            "variant_id": "13a13e37-0ee4-409f-ae2d-546bf9615898",
+            "item_id": "b6875d84-58cc-43f5-bad2-f71993f685ce",
+            "sku": "11142",
+            "reference_variant_id": null,
+            "option1_value": null,
+            "option2_value": null,
+            "option3_value": null,
+            "barcode": "6974366620001",
+            "cost": 0.0,
+            "purchase_cost": null,
+            "default_pricing_type": "FIXED",
+            "default_price": 195.0,
+            "stores": [
+              {
+                "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+                "pricing_type": "FIXED",
+                "price": 195.0,
+                "available_for_sale": true,
+                "optimal_stock": null,
+                "low_stock": 0
+              }
+            ],
+            "created_at": "2026-12-24T10:24:27.000Z",
+            "updated_at": "2026-12-24T10:24:27.000Z",
+            "deleted_at": null
+          }
+        ]
+      },
+      {
         "id": "4d1a6694-3c6a-45e7-9c35-ab9e9ec65b03",
         "handle": "samsung-a53-5g-oled-frame",
         "reference_id": null,
@@ -1805,7 +1913,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-12-07T11:42:26.000Z",
-        "updated_at": "2026-12-07T11:42:26.000Z",
+        "updated_at": "2026-12-24T10:32:53.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -1825,7 +1933,7 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 530.0,
+                "price": 495.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 0
@@ -2183,7 +2291,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-12-01T07:35:40.000Z",
-        "updated_at": "2026-12-01T07:35:40.000Z",
+        "updated_at": "2026-12-24T10:36:08.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -28949,13 +29057,13 @@
         "id": "35a0499b-c2a8-42dc-a3f2-ab83ea8dd5b2",
         "handle": "m200-scratch-repair-solution",
         "reference_id": null,
-        "item_name": "M200 SCRATCH REPAIR SOLUTION",
+        "item_name": "Sunshine INSOLUTION PAD S-160",
         "description": null,
-        "track_stock": false,
+        "track_stock": true,
         "sold_by_weight": false,
         "is_composite": false,
         "use_production": false,
-        "category_id": null,
+        "category_id": "6cff14ba-139d-45e0-b047-563ecb2fb0ab",
         "components": [],
         "primary_supplier_id": null,
         "tax_ids": [],
@@ -28967,7 +29075,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-08-11T10:18:29.000Z",
-        "updated_at": "2026-08-11T10:18:29.000Z",
+        "updated_at": "2026-12-24T10:34:57.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -28978,7 +29086,7 @@
             "option1_value": null,
             "option2_value": null,
             "option3_value": null,
-            "barcode": "758500249764",
+            "barcode": "6971806519956",
             "cost": 0.0,
             "purchase_cost": null,
             "default_pricing_type": "FIXED",
@@ -28987,14 +29095,14 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 250.0,
+                "price": 290.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
-                "low_stock": null
+                "low_stock": 0
               }
             ],
             "created_at": "2026-08-11T10:18:30.000Z",
-            "updated_at": "2026-08-11T10:18:30.000Z",
+            "updated_at": "2026-12-24T10:34:57.000Z",
             "deleted_at": null
           }
         ]
@@ -44035,7 +44143,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-09-28T07:10:24.000Z",
-        "updated_at": "2026-10-19T03:52:11.000Z",
+        "updated_at": "2026-12-24T10:52:32.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -44055,7 +44163,7 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 240.0,
+                "price": 250.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
                 "low_stock": 1
@@ -61784,6 +61892,18 @@
   "inventory": {
     "inventory_levels": [
       {
+        "variant_id": "093f4638-a5c1-4e95-9bcc-6070054909a3",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 2,
+        "updated_at": "2026-12-24T10:40:55.000Z"
+      },
+      {
+        "variant_id": "13a13e37-0ee4-409f-ae2d-546bf9615898",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 3,
+        "updated_at": "2026-12-24T10:24:27.000Z"
+      },
+      {
         "variant_id": "1972727f-25d1-4b8f-a257-8a9cbf29a4a7",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 1,
@@ -61930,8 +62050,8 @@
       {
         "variant_id": "17cbe750-9819-4690-8629-2f63fd9e504e",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-13T12:42:18.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-24T08:46:38.000Z"
       },
       {
         "variant_id": "401c886d-f3c5-4803-9aa6-81d4b248c801",
@@ -61978,8 +62098,8 @@
       {
         "variant_id": "124f1848-9b98-4b08-9a54-c9809c26141d",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-13T09:10:01.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-24T10:25:53.000Z"
       },
       {
         "variant_id": "696453b7-f1d7-4694-96d6-9ae612680b77",
@@ -62014,8 +62134,8 @@
       {
         "variant_id": "3cebfa3f-df8f-449b-ae7c-a8bebaa489e7",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-02T13:14:53.000Z"
+        "in_stock": 3,
+        "updated_at": "2026-12-24T10:36:08.000Z"
       },
       {
         "variant_id": "4d3a3bd0-5ef0-4603-8b19-bd13115b9a42",
@@ -62962,8 +63082,8 @@
       {
         "variant_id": "6b7d9f95-88c0-4da2-955e-ffa655a9a8c6",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-10-12T11:45:33.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-24T07:55:51.000Z"
       },
       {
         "variant_id": "d655eaeb-982a-46d0-becb-7c9130a4608e",
@@ -63760,8 +63880,8 @@
       {
         "variant_id": "63172548-8ea5-471d-9f65-73ba89deb6ac",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-11-13T08:55:04.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-24T12:43:17.000Z"
       },
       {
         "variant_id": "2b6dc0ab-769a-453e-a42b-5fe04c1b608a",
@@ -64724,6 +64844,12 @@
         "updated_at": "2026-12-05T02:55:16.000Z"
       },
       {
+        "variant_id": "97d98639-edbc-45c3-bbe9-5dce374a66ec",
+        "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
+        "in_stock": 1,
+        "updated_at": "2026-12-24T10:34:57.000Z"
+      },
+      {
         "variant_id": "f38c4373-8e64-48ab-997e-179b79306b37",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 1,
@@ -65081,7 +65207,7 @@
         "variant_id": "0a817a99-94b2-41b4-a05d-3bef2c8ad35d",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 1,
-        "updated_at": "2026-10-31T11:10:55.000Z"
+        "updated_at": "2026-12-24T09:11:19.000Z"
       },
       {
         "variant_id": "107eacd5-e93c-4c92-9512-36bad1f4b6b1",
@@ -65200,8 +65326,8 @@
       {
         "variant_id": "9cabb4f5-f7be-4498-acbe-d46d4da1c618",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-24T03:28:43.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-24T09:11:39.000Z"
       },
       {
         "variant_id": "e3428488-da00-4783-9ac1-859945324669",
@@ -65254,8 +65380,8 @@
       {
         "variant_id": "488cd213-2134-4c33-b3cc-83e0f11f6b43",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 7,
-        "updated_at": "2026-12-20T11:29:22.000Z"
+        "in_stock": 6,
+        "updated_at": "2026-12-24T08:39:03.000Z"
       },
       {
         "variant_id": "37783ea5-207f-4918-9e81-dd6987867074",
@@ -65392,8 +65518,8 @@
       {
         "variant_id": "13c51e1f-e1db-4af8-82d0-07d69dddca74",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 6,
-        "updated_at": "2026-12-21T08:20:42.000Z"
+        "in_stock": 5,
+        "updated_at": "2026-12-24T12:44:32.000Z"
       },
       {
         "variant_id": "8f68ff88-c677-4c91-bb68-5a2f1830afbf",
@@ -67114,8 +67240,8 @@
       {
         "variant_id": "cd848d45-8bbf-4f10-9183-7ad6a4db037b",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 5,
-        "updated_at": "2026-12-16T11:27:15.000Z"
+        "in_stock": 4,
+        "updated_at": "2026-12-24T07:30:57.000Z"
       },
       {
         "variant_id": "ba5fe885-4b13-464b-a932-3fe10598810c",
@@ -67552,8 +67678,8 @@
       {
         "variant_id": "14faaef8-8171-4024-b078-5fae2e286d13",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-07T12:00:20.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-24T12:43:17.000Z"
       },
       {
         "variant_id": "680e6fb6-89a0-4af5-8f73-a7bfef4881c6",
@@ -68128,8 +68254,8 @@
       {
         "variant_id": "c4aad36e-4c90-4daf-8470-d06cdd6473d5",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 3,
-        "updated_at": "2026-12-23T03:31:14.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-24T08:36:19.000Z"
       },
       {
         "variant_id": "974d7810-195d-42c1-8af6-63e41873353b",
@@ -68163,5 +68289,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-24 13:23:36"
+  "last_updated": "2026-12-24 20:59:58"
 }
