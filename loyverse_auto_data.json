@@ -1517,7 +1517,7 @@
         "id": "9863395b-59b6-48e7-820b-389385e61cd8",
         "handle": "redmi-note-13-pro-5g-body-green",
         "reference_id": null,
-        "item_name": "Redmi Note 13 pro 5g body green",
+        "item_name": "Redmi Note 13 pro 5g back glass Green",
         "description": null,
         "track_stock": true,
         "sold_by_weight": false,
@@ -1535,7 +1535,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2026-12-09T04:19:40.000Z",
-        "updated_at": "2026-12-09T04:19:40.000Z",
+        "updated_at": "2026-12-24T05:04:28.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -1555,10 +1555,10 @@
               {
                 "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
                 "pricing_type": "FIXED",
-                "price": 300.0,
+                "price": 150.0,
                 "available_for_sale": true,
                 "optimal_stock": null,
-                "low_stock": null
+                "low_stock": 0
               }
             ],
             "created_at": "2026-12-09T04:19:40.000Z",
@@ -61918,8 +61918,8 @@
       {
         "variant_id": "32460b6d-6144-4ed4-9f91-b0ddb86e63c0",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-15T04:33:22.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-24T03:24:58.000Z"
       },
       {
         "variant_id": "221690fc-4796-4123-8cce-c20a504de970",
@@ -61948,8 +61948,8 @@
       {
         "variant_id": "e443e9fd-a67c-482e-871f-64fb7531cc99",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 0,
-        "updated_at": "2026-12-23T04:02:31.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-24T05:04:28.000Z"
       },
       {
         "variant_id": "aac5b590-f25e-4781-984f-3b74e442e369",
@@ -65194,14 +65194,14 @@
       {
         "variant_id": "d232e3fe-1785-45c3-a28e-b1891e6e98bd",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-09-26T04:23:57.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-24T03:57:45.000Z"
       },
       {
         "variant_id": "9cabb4f5-f7be-4498-acbe-d46d4da1c618",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-09-29T04:32:09.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-24T03:28:43.000Z"
       },
       {
         "variant_id": "e3428488-da00-4783-9ac1-859945324669",
@@ -65878,8 +65878,8 @@
       {
         "variant_id": "713926bc-c0a8-4f71-87b1-5fc82ca35550",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-23T10:32:14.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-24T02:39:44.000Z"
       },
       {
         "variant_id": "007b9d5a-cfe8-4372-8c8f-86eac8ff8819",
@@ -66472,8 +66472,8 @@
       {
         "variant_id": "4b460219-06f3-4e5e-adf3-7e7a705da7b9",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-20T07:13:28.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-24T03:49:00.000Z"
       },
       {
         "variant_id": "303084d7-2739-4056-8125-da7d13f30d39",
@@ -66964,8 +66964,8 @@
       {
         "variant_id": "0112f6e5-4160-4ea6-bcbe-0e32e0b434e2",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-20T11:18:36.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-24T03:49:00.000Z"
       },
       {
         "variant_id": "d9abab77-924a-4b83-bda4-1c53b9448971",
@@ -67294,8 +67294,8 @@
       {
         "variant_id": "b957bc6b-9709-4a68-8473-cc1dd4cb5bb1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-11-26T08:17:40.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-24T05:02:13.000Z"
       },
       {
         "variant_id": "036578b2-d89f-465e-9489-b48e71ad92a3",
@@ -67594,14 +67594,14 @@
       {
         "variant_id": "5f559c34-6070-4742-9504-5c72736749bd",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 9,
-        "updated_at": "2026-12-20T08:04:23.000Z"
+        "in_stock": 8,
+        "updated_at": "2026-12-24T03:28:43.000Z"
       },
       {
         "variant_id": "0750295e-10f5-4d8b-a813-282f64f654d1",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 7,
-        "updated_at": "2026-12-23T10:32:14.000Z"
+        "in_stock": 6,
+        "updated_at": "2026-12-24T02:40:46.000Z"
       },
       {
         "variant_id": "d76609fb-7b0c-42cf-aae7-c2a88dae400d",
@@ -68163,5 +68163,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-24 07:03:08"
+  "last_updated": "2026-12-24 13:23:36"
 }
