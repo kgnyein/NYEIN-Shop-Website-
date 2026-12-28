@@ -49219,7 +49219,7 @@
         "option2_name": null,
         "option3_name": null,
         "created_at": "2025-06-18T09:47:24.000Z",
-        "updated_at": "2026-11-11T04:39:02.000Z",
+        "updated_at": "2026-12-28T11:01:47.000Z",
         "deleted_at": null,
         "variants": [
           {
@@ -62818,8 +62818,8 @@
       {
         "variant_id": "d15d4f53-1fa6-4d67-9243-7971693b2d33",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-10-19T09:49:36.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-28T11:00:07.000Z"
       },
       {
         "variant_id": "614026d4-3fd7-419c-bfcf-3f7f93cebf12",
@@ -63754,8 +63754,8 @@
       {
         "variant_id": "4c3dc05d-dc67-418e-8943-983e1ac7fa68",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-09-08T09:56:56.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-28T11:00:07.000Z"
       },
       {
         "variant_id": "3e92c927-5798-40cf-b173-c1da16dc8e2a",
@@ -64324,8 +64324,8 @@
       {
         "variant_id": "186d0f4b-2661-4a5d-a93a-2632fffb34e7",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-01T07:38:02.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-28T11:00:07.000Z"
       },
       {
         "variant_id": "15fdf8ff-38aa-4991-9268-c9c9c1adbb29",
@@ -66910,8 +66910,8 @@
       {
         "variant_id": "8b2721c2-2e97-46a3-b042-a98f15f769bf",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-09T07:33:48.000Z"
+        "in_stock": 20,
+        "updated_at": "2026-12-28T11:01:47.000Z"
       },
       {
         "variant_id": "03de8c73-4e09-4fe5-8334-fb73696d8cd1",
@@ -67763,7 +67763,7 @@
         "variant_id": "7d039609-39c8-4bcb-ac84-9348f077d6a5",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
         "in_stock": 2,
-        "updated_at": "2026-12-19T12:12:10.000Z"
+        "updated_at": "2026-12-28T11:06:04.000Z"
       },
       {
         "variant_id": "ead7aff6-b170-4e08-96c3-76ca001b69f4",
@@ -68229,5 +68229,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-28 16:39:13"
+  "last_updated": "2026-12-29 03:27:08"
 }
