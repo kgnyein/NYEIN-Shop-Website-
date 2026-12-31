@@ -62092,8 +62092,8 @@
       {
         "variant_id": "68b9b385-291c-42c6-a021-e528c07ffc2a",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-09T08:02:58.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-31T06:43:10.000Z"
       },
       {
         "variant_id": "e6f9730b-c99a-4f20-9292-5117c66b836a",
@@ -64612,8 +64612,8 @@
       {
         "variant_id": "1e5aa5c5-d953-4956-b432-c42fca29f1a6",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 4,
-        "updated_at": "2026-12-12T07:42:29.000Z"
+        "in_stock": 3,
+        "updated_at": "2026-12-31T07:55:17.000Z"
       },
       {
         "variant_id": "bc76c402-979b-4341-95db-b07c9744d099",
@@ -65926,8 +65926,8 @@
       {
         "variant_id": "e66025e0-c702-4bed-9d75-194dd167b52e",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 2,
-        "updated_at": "2026-12-01T10:42:26.000Z"
+        "in_stock": 1,
+        "updated_at": "2026-12-31T06:20:38.000Z"
       },
       {
         "variant_id": "d440dab6-baf5-470e-a1df-2f8ee68bb321",
@@ -66916,8 +66916,8 @@
       {
         "variant_id": "d4389406-8be2-4bd1-b90e-7b0a4ec66899",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 3,
-        "updated_at": "2026-12-29T07:35:56.000Z"
+        "in_stock": 2,
+        "updated_at": "2026-12-31T05:55:57.000Z"
       },
       {
         "variant_id": "0e213af5-12f8-4afb-aa55-2a185f08702d",
@@ -68056,8 +68056,8 @@
       {
         "variant_id": "0018bb10-6443-442b-9f43-a557b794e4a4",
         "store_id": "13102092-10eb-4677-9480-296a2c89aeb6",
-        "in_stock": 1,
-        "updated_at": "2026-12-25T02:57:50.000Z"
+        "in_stock": 0,
+        "updated_at": "2026-12-31T05:40:09.000Z"
       },
       {
         "variant_id": "8de74b8a-3b15-49de-b458-4ce9caa1b900",
@@ -68289,5 +68289,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-31 07:58:34"
+  "last_updated": "2026-12-31 14:47:34"
 }
